@@ -78,6 +78,35 @@ thresholds and mathematics, MCP scanner signatures, cloud tenant
 configurations, and the production test corpus. The flow is public; the
 recipe inside each stage is not.
 
+## The 12 trends of 2027 — control catalog
+
+Every trend gets the same treatment: flow outline, public contract,
+synthetic EXAMPLE decisions, framework/platform mapping, and the
+production logic named as withheld. Momentum and evidence are our
+scoring (0–10) from a 16-video scan — not source numbers; the gap is
+hype risk. Full index: [`trends/README.md`](trends/README.md).
+
+| # | Trend | Momentum | Evidence | Verdict |
+|---|---|---|---|---|
+| 1 | [Agent Identity](trends/agent-identity/README.md) | 9 | 8 | **ACT NOW** |
+| 2 | [MCP & Tool Security](trends/mcp-tool-security/README.md) | 9 | 6 | **ACT NOW** |
+| 3 | [Control Plane & Agent Registry](trends/control-plane-registry/README.md) | 8 | 7 | **ACT NOW** |
+| 4 | [Long-Horizon Agents](trends/long-horizon-agents/README.md) | 9 | 6 | **BUILD** |
+| 5 | [Agents Doing Audit & SOX Work](trends/agents-doing-audit-sox/README.md) | 8 | 3 | **PILOT ONLY** |
+| 6 | [Continual Learning & Drift](trends/continual-learning-drift/README.md) | 7 | 4 | **CONTROL FIRST** |
+| 7 | [AI-Native Swarms](trends/ai-native-swarms/README.md) | 8 | 3 | **WATCH + TEST** |
+| 8 | [Agent-Native Web](trends/agent-native-web/README.md) | 7 | 2 | **WATCH** |
+| 9 | [Human–AI Pairing](trends/human-ai-pairing/README.md) | 8 | 3 | **REDESIGN REVIEW** |
+| 10 | [Agent Certification](trends/agent-certification/README.md) | 6 | 1 | **UNPROVEN** |
+| 11 | [Autonomous Scientific Discovery](trends/scientific-discovery/README.md) | 6 | 3 | **WATCH** |
+| 12 | [Neuro-Architected AI](trends/neuro-architected-ai/README.md) | 5 | 2 | **WATCH** |
+
+Framework and platform names across the catalog — NIST AI RMF,
+ISO/IEC 42001, OWASP MCP / LLM / Agentic Top 10, MITRE ATLAS, MIT AI
+Governance Map, AWS, GCP, Azure, OpenAI, Anthropic, Google Gemini,
+NVIDIA NIM / NeMo, Microsoft Entra / Agent 365, IBM — are mappings and
+integration targets, not certifications or endorsements.
+
 ---
 
 ## 1 · agent-guardian — the governance sidecar
