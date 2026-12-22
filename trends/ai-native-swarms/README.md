@@ -4,7 +4,7 @@
 
 Momentum **8/10** · Evidence **3/10** · Verdict **WATCH + TEST** — our
 scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 12 trends](../README.md)
+Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
 
 ## The trend
 

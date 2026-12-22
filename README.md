@@ -78,13 +78,15 @@ thresholds and mathematics, MCP scanner signatures, cloud tenant
 configurations, and the production test corpus. The flow is public; the
 recipe inside each stage is not.
 
-## The 12 trends of 2027 — control catalog
+## The 34 trends of 2027 — control catalog
 
 Every trend gets the same treatment: flow outline, public contract,
 synthetic EXAMPLE decisions, framework/platform mapping, and the
-production logic named as withheld. Momentum and evidence are our
-scoring (0–10) from a 16-video scan — not source numbers; the gap is
-hype risk. Full index: [`trends/README.md`](trends/README.md).
+production logic named as withheld. The first 12 came from a 16-video
+scan; trends 13–34 from a December 2026 source scan across vendor,
+standards, and analyst/auditor publications. Momentum and evidence are
+our scoring (0–10) — not source numbers; the gap is hype risk. Full
+index: [`trends/README.md`](trends/README.md).
 
 | # | Trend | Momentum | Evidence | Verdict |
 |---|---|---|---|---|
@@ -100,6 +102,28 @@ hype risk. Full index: [`trends/README.md`](trends/README.md).
 | 10 | [Agent Certification](trends/agent-certification/README.md) | 6 | 1 | **UNPROVEN** |
 | 11 | [Autonomous Scientific Discovery](trends/scientific-discovery/README.md) | 6 | 3 | **WATCH** |
 | 12 | [Neuro-Architected AI](trends/neuro-architected-ai/README.md) | 5 | 2 | **WATCH** |
+| 13 | [Runtime Containment & Sandboxing](trends/runtime-containment/README.md) | 9 | 7 | **ACT NOW** |
+| 14 | [Context & Memory Integrity](trends/context-memory-integrity/README.md) | 9 | 6 | **ACT NOW** |
+| 15 | [Instruction Trust & Prompt Injection](trends/instruction-trust-prompt-injection/README.md) | 9 | 7 | **ACT NOW** |
+| 16 | [Agent Data & RAG Governance](trends/agent-data-rag-governance/README.md) | 9 | 6 | **ACT NOW** |
+| 17 | [Egress, Exfiltration & DLP](trends/egress-exfiltration-dlp/README.md) | 8 | 6 | **ACT NOW** |
+| 18 | [Agent Supply Chain & AI-BOM](trends/supply-chain-ai-bom/README.md) | 8 | 6 | **BUILD** |
+| 19 | [Evaluation, Red-Teaming & Continuous Assurance](trends/evaluation-red-teaming/README.md) | 9 | 6 | **BUILD** |
+| 20 | [Observability, Tracing & Audit Evidence](trends/observability-tracing-evidence/README.md) | 9 | 7 | **ACT NOW** |
+| 21 | [Incident Response & Rogue Agents](trends/incident-response-rogue-agents/README.md) | 8 | 5 | **BUILD** |
+| 22 | [Cost, Budget & Rate Governance](trends/cost-budget-governance/README.md) | 8 | 6 | **BUILD** |
+| 23 | [Model Routing & Portfolio Governance](trends/model-routing-portfolio/README.md) | 7 | 5 | **BUILD** |
+| 24 | [Third-Party, Shadow & Local Agents](trends/third-party-shadow-agents/README.md) | 9 | 6 | **ACT NOW** |
+| 25 | [Jurisdictional Compliance & Sovereignty](trends/jurisdictional-compliance-sovereignty/README.md) | 8 | 6 | **BUILD** |
+| 26 | [Responsible-AI Impacts](trends/responsible-ai-impacts/README.md) | 7 | 5 | **CONTROL FIRST** |
+| 27 | [Payments & Commerce Agents](trends/payments-commerce-agents/README.md) | 8 | 5 | **PILOT ONLY** |
+| 28 | [Coding & Computer-Use Agents](trends/coding-computer-use-agents/README.md) | 9 | 6 | **BUILD** |
+| 29 | [Agent Change Management & Versioning](trends/agent-change-management/README.md) | 8 | 6 | **BUILD** |
+| 30 | [Digital Workforce & Decision Rights](trends/digital-workforce-decision-rights/README.md) | 7 | 4 | **CONTROL FIRST** |
+| 31 | [Sequence & Temporal Policy](trends/sequence-temporal-policy/README.md) | 8 | 5 | **BUILD** |
+| 32 | [Interoperability & Protocol Governance](trends/interoperability-protocol-governance/README.md) | 7 | 4 | **WATCH + TEST** |
+| 33 | [Independent Assurance & Three Lines](trends/independent-assurance-three-lines/README.md) | 7 | 5 | **BUILD** |
+| 34 | [Edge & Physical Agents](trends/edge-physical-agents/README.md) | 6 | 3 | **WATCH** |
 
 Framework and platform names across the catalog — NIST AI RMF,
 ISO/IEC 42001, OWASP MCP / LLM / Agentic Top 10, MITRE ATLAS, MIT AI
@@ -240,7 +264,8 @@ Ramkumar Bharathan.*
 
 ## 5 · Agent Guardrails 2027 — the horizon
 
-Security configuration guardrails for the 12 AI-agent trends of 2027 —
+Security configuration guardrails for the 34 AI-agent trends and control
+families of 2027 —
 identity, MCP security, control plane, drift, long-horizon execution,
 SOX evidence — across AWS, GCP, and Azure, for all major models.
 
