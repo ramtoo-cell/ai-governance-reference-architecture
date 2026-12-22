@@ -1,4 +1,4 @@
-# AI Governance Showcase
+# AI Governance Reference Architecture
 
 **Agent assurance, built by an auditor.** Headers and diagrams only — the
 code behind every project below is private.
@@ -7,13 +7,13 @@ code behind every project below is private.
 > [ramtoo@gmail.com · github.com/ramtoo-cell](https://ramtoo@gmail.com · github.com/ramtoo-cell).**
 > All rights reserved.
 
-![Showcase](https://img.shields.io/badge/showcase-headers_%26_diagrams_only-76B900?style=flat-square)
+![Reference Architecture](https://img.shields.io/badge/reference architecture-headers_%26_diagrams_only-76B900?style=flat-square)
 ![Code](https://img.shields.io/badge/code-private-B3261E?style=flat-square)
 ![Contact](https://img.shields.io/badge/for_code-contact_Ramkumar_Bharathan-F9AB00?style=flat-square)
 
 ## The agent control lifecycle
 
-Every project in this showcase guards a stage of one lifecycle: an agent
+Every project in this reference architecture guards a stage of one lifecycle: an agent
 is identified, constrained, watched, evidenced, and judged.
 
 ```mermaid
@@ -29,7 +29,7 @@ flowchart LR
     classDef red fill:#FCE8E6,stroke:#A50E0E,color:#7A0C0C,stroke-width:2px
 ```
 
-| Stage | Question it answers | Showcase project |
+| Stage | Question it answers | Reference Architecture project |
 |---|---|---|
 | Identity & policy | Who is allowed to do what? | agent-guardian |
 | Gate | Who approved this tool call? | agentgate |
@@ -184,7 +184,7 @@ contact Ramkumar Bharathan.
 ## About
 
 Built by **Ramkumar Bharathan** — technology audit innovation, AI
-governance research. This showcase is the shop window: diagrams, headers,
+governance research. This reference architecture is the shop window: diagrams, headers,
 and the shape of the work. The inner code and ideas stay private.
 
 > **For code, license, or patent terms, contact Ramkumar Bharathan —
