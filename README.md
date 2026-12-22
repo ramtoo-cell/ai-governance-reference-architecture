@@ -4,7 +4,7 @@
 code behind every project below is private.
 
 > **For code, license, or patent terms, contact Ramkumar Bharathan —
-> [github.com/ramtoo-cell](https://github.com/ramtoo-cell).**
+> [ramtoo@gmail.com · github.com/ramtoo-cell](https://ramtoo@gmail.com · github.com/ramtoo-cell).**
 > All rights reserved.
 
 ![Showcase](https://img.shields.io/badge/showcase-headers_%26_diagrams_only-76B900?style=flat-square)
@@ -175,7 +175,7 @@ Security configuration guardrails for the 12 AI-agent trends of 2027 —
 identity, MCP security, control plane, drift, long-horizon execution,
 SOX evidence — across AWS, GCP, and Azure, for all major models.
 
-**[Agent Guardrails 2027 — Overview](https://github.com/ramtoo-cell/agent-guardrails-2027-overview)**
+**[Agent Guardrails 2027 — Overview](https://ramtoo@gmail.com · github.com/ramtoo-cell/agent-guardrails-2027-overview)**
 — trend graph, architecture diagram, control headers. Code private,
 contact Ramkumar Bharathan.
 
@@ -188,7 +188,7 @@ governance research. This showcase is the shop window: diagrams, headers,
 and the shape of the work. The inner code and ideas stay private.
 
 > **For code, license, or patent terms, contact Ramkumar Bharathan —
-> [github.com/ramtoo-cell](https://github.com/ramtoo-cell).**
+> [ramtoo@gmail.com · github.com/ramtoo-cell](https://ramtoo@gmail.com · github.com/ramtoo-cell).**
 
 All rights reserved. Nothing here certifies compliance with any standard;
 references to audit and AI-governance frameworks are mappings, not
