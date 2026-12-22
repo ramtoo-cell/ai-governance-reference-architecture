@@ -40,6 +40,25 @@ flowchart LR
 | Platform | How does it all compose at scale? | AI Agent Research Engine |
 | Horizon | What must be controlled by 2027? | Agent Guardrails 2027 |
 
+## Be the trend: lived evidence, not generated pages
+
+The top 12 trends are deep, not shallow: each has a self-test page
+showing how the agent paired with Ram embodies that trend, the real
+evidence from the night this was built, the honest gap, a unique
+invariant and failure mode, and a labelled opportunity thesis with
+the math shown. Trends 13–50 are catalog treatment until they earn
+the same depth. Read [Be the Trend](docs/be-the-trend.md) and the
+[one-line explainers](docs/one-line-explainers.md).
+
+## Collaborate
+
+Copy the outline freely — chevrons, flow, contracts, catalog. The
+recipe stays private: production decision logic, policy logic, drift
+math, scanner signatures, and test corpus are withheld by design and
+named per trend. If you are building agent governance and want the
+code, a license, patent terms, or a collaborator who audits what he
+builds: **Ramkumar Bharathan — [ramtoo@gmail.com](mailto:ramtoo@gmail.com)**.
+
 ---
 
 ## Run the demo
@@ -78,12 +97,12 @@ thresholds and mathematics, MCP scanner signatures, cloud tenant
 configurations, and the production test corpus. The flow is public; the
 recipe inside each stage is not.
 
-## The 34 trends of 2027 — control catalog
+## The 50 trends of 2027 — control catalog
 
 Every trend gets the same treatment: flow outline, public contract,
 synthetic EXAMPLE decisions, framework/platform mapping, and the
 production logic named as withheld. The first 12 came from a 16-video
-scan; trends 13–34 from a December 2026 source scan across vendor,
+scan; trends 13–50 from a December 2026 source scan across vendor,
 standards, and analyst/auditor publications. Momentum and evidence are
 our scoring (0–10) — not source numbers; the gap is hype risk. Full
 index: [`trends/README.md`](trends/README.md).
@@ -124,6 +143,22 @@ index: [`trends/README.md`](trends/README.md).
 | 32 | [Interoperability & Protocol Governance](trends/interoperability-protocol-governance/README.md) | 7 | 4 | **WATCH + TEST** |
 | 33 | [Independent Assurance & Three Lines](trends/independent-assurance-three-lines/README.md) | 7 | 5 | **BUILD** |
 | 34 | [Edge & Physical Agents](trends/edge-physical-agents/README.md) | 6 | 3 | **WATCH** |
+| 35 | [Secrets & Credential Governance](trends/secrets-credential-governance/README.md) | 8 | 7 | **ACT NOW** |
+| 36 | [Delegation Chains & Authority Attenuation](trends/delegation-chains-authority/README.md) | 8 | 7 | **ACT NOW** |
+| 37 | [Kill Switch & Emergency Stop](trends/kill-switch-emergency-stop/README.md) | 7 | 6 | **BUILD** |
+| 38 | [Privacy, Retention & Deletion](trends/privacy-retention-deletion/README.md) | 8 | 7 | **ACT NOW** |
+| 39 | [Data Lineage & Taint Tracking](trends/data-lineage-taint-tracking/README.md) | 7 | 6 | **BUILD** |
+| 40 | [Approval Fatigue & Oversight Quality](trends/approval-fatigue-oversight-quality/README.md) | 8 | 6 | **BUILD** |
+| 41 | [Content Provenance, C2PA & Watermarking](trends/content-provenance-c2pa/README.md) | 8 | 6 | **BUILD** |
+| 42 | [Monitor & Judge Agents](trends/monitor-judge-agents/README.md) | 8 | 6 | **BUILD** |
+| 43 | [Voice Agents](trends/voice-agents/README.md) | 8 | 6 | **BUILD** |
+| 44 | [Synthetic Data Governance](trends/synthetic-data-governance/README.md) | 7 | 5 | **WATCH** |
+| 45 | [Model Extraction & Theft Defense](trends/model-extraction-theft/README.md) | 8 | 6 | **BUILD** |
+| 46 | [Agent Marketplaces & Procurement](trends/agent-marketplaces-procurement/README.md) | 8 | 6 | **BUILD** |
+| 47 | [Agent Insurance & Liability Transfer](trends/agent-insurance-liability/README.md) | 6 | 5 | **WATCH** |
+| 48 | [Energy & Carbon Governance](trends/energy-carbon-governance/README.md) | 7 | 5 | **WATCH** |
+| 49 | [Accessibility Agents](trends/accessibility-agents/README.md) | 7 | 5 | **BUILD** |
+| 50 | [Localization & Language Parity](trends/localization-language-parity/README.md) | 7 | 5 | **BUILD** |
 
 Framework and platform names across the catalog — NIST AI RMF,
 ISO/IEC 42001, OWASP MCP / LLM / Agentic Top 10, MITRE ATLAS, MIT AI
@@ -264,7 +299,7 @@ Ramkumar Bharathan.*
 
 ## 5 · Agent Guardrails 2027 — the horizon
 
-Security configuration guardrails for the 34 AI-agent trends and control
+Security configuration guardrails for the 50 AI-agent trends and control
 families of 2027 —
 identity, MCP security, control plane, drift, long-horizon execution,
 SOX evidence — across AWS, GCP, and Azure, for all major models.

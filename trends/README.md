@@ -1,16 +1,16 @@
-# The 34 AI-Agent Trends of 2027 — Control Catalog
+# The 50 AI-Agent Trends of 2027 — Control Catalog
 
 Copyright © 2026 Ramkumar Bharathan. All rights reserved. See
 [`../LICENSE`](../LICENSE) and [`../NOTICE.md`](../NOTICE.md).
 
-Thirty-four trends and control families, each with the same treatment:
+Fifty trends and control families, each with the same treatment:
 the flow outline, the public contract, a synthetic EXAMPLE decision
 table, framework and platform mappings — and the production logic named
 as withheld, never revealed. The recipe outline is public; the main
 recipe is not.
 
 The first 12 came from a 16-video scan of 2027 AI-agent trends. Trends
-13–34 were added after a December 2026 source scan across vendor,
+13–50 were added after a December 2026 source scan across vendor,
 standards, and analyst/auditor publications; each was kept only where
 opened primary sources supported a distinct family. Momentum and
 evidence are **our scoring (0–10)** from those scans — not source
@@ -53,6 +53,32 @@ of evidence, control first.
 | 32 | [Interoperability & Protocol Governance](interoperability-protocol-governance/README.md) | 7 | 4 | 3 | **WATCH + TEST** |
 | 33 | [Independent Assurance & Three Lines](independent-assurance-three-lines/README.md) | 7 | 5 | 2 | **BUILD** |
 | 34 | [Edge & Physical Agents](edge-physical-agents/README.md) | 6 | 3 | 3 | **WATCH** |
+| 35 | [Secrets & Credential Governance](secrets-credential-governance/README.md) | 8 | 7 | 1 | **ACT NOW** |
+| 36 | [Delegation Chains & Authority Attenuation](delegation-chains-authority/README.md) | 8 | 7 | 1 | **ACT NOW** |
+| 37 | [Kill Switch & Emergency Stop](kill-switch-emergency-stop/README.md) | 7 | 6 | 1 | **BUILD** |
+| 38 | [Privacy, Retention & Deletion](privacy-retention-deletion/README.md) | 8 | 7 | 1 | **ACT NOW** |
+| 39 | [Data Lineage & Taint Tracking](data-lineage-taint-tracking/README.md) | 7 | 6 | 1 | **BUILD** |
+| 40 | [Approval Fatigue & Oversight Quality](approval-fatigue-oversight-quality/README.md) | 8 | 6 | 2 | **BUILD** |
+| 41 | [Content Provenance, C2PA & Watermarking](content-provenance-c2pa/README.md) | 8 | 6 | 2 | **BUILD** |
+| 42 | [Monitor & Judge Agents](monitor-judge-agents/README.md) | 8 | 6 | 2 | **BUILD** |
+| 43 | [Voice Agents](voice-agents/README.md) | 8 | 6 | 2 | **BUILD** |
+| 44 | [Synthetic Data Governance](synthetic-data-governance/README.md) | 7 | 5 | 2 | **WATCH** |
+| 45 | [Model Extraction & Theft Defense](model-extraction-theft/README.md) | 8 | 6 | 2 | **BUILD** |
+| 46 | [Agent Marketplaces & Procurement](agent-marketplaces-procurement/README.md) | 8 | 6 | 2 | **BUILD** |
+| 47 | [Agent Insurance & Liability Transfer](agent-insurance-liability/README.md) | 6 | 5 | 1 | **WATCH** |
+| 48 | [Energy & Carbon Governance](energy-carbon-governance/README.md) | 7 | 5 | 2 | **WATCH** |
+| 49 | [Accessibility Agents](accessibility-agents/README.md) | 7 | 5 | 2 | **BUILD** |
+| 50 | [Localization & Language Parity](localization-language-parity/README.md) | 7 | 5 | 2 | **BUILD** |
+
+## Deep first: the top 12, lived
+
+The first 12 trends carry a deep **self-test page** each — how the
+agent that built this catalog embodies the trend paired with its
+human, with tonight's evidence, honest gaps, and a labelled
+opportunity thesis with math shown. Start at
+[Be the Trend](../docs/be-the-trend.md); speak any trend in one line
+with the [one-line explainers](../docs/one-line-explainers.md).
+Trends 13–50 are catalog treatment, stated as such.
 
 ## How to read a trend page
 
