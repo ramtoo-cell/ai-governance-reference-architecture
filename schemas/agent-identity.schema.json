@@ -1,0 +1,69 @@
+{
+  "$id": "https://github.com/ramtoo-cell/ai-governance-reference-architecture/schemas/agent-identity.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Public contract for an AI agent's own identity: who the agent is, who owns it, what it is for, and where it runs. Contract only \u2014 how identities are issued, scoped, certified, and revoked in production is withheld by design. Copyright (c) 2026 Ramkumar Bharathan. All rights reserved.",
+  "properties": {
+    "agent_id": {
+      "description": "Stable unique identifier for the agent, distinct from any human user identity.",
+      "examples": [
+        "agent-example-invoice-helper"
+      ],
+      "type": "string"
+    },
+    "delegated_by": {
+      "description": "Optional: the human or system on whose behalf the agent acts, recorded separately from the agent's own identity.",
+      "type": "string"
+    },
+    "display_name": {
+      "description": "Human-readable name shown to reviewers and approvers.",
+      "type": "string"
+    },
+    "environment": {
+      "description": "Deployment environment the identity is valid in.",
+      "examples": [
+        "demo",
+        "staging",
+        "production"
+      ],
+      "type": "string"
+    },
+    "owner": {
+      "description": "Named accountable owner (person or team) for this agent's behaviour.",
+      "type": "string"
+    },
+    "purpose": {
+      "description": "Stated purpose the agent is authorised to pursue; actions outside it are out of scope.",
+      "type": "string"
+    },
+    "status": {
+      "description": "Lifecycle status of the identity.",
+      "enum": [
+        "active",
+        "suspended",
+        "retired"
+      ],
+      "type": "string"
+    },
+    "valid_from": {
+      "description": "Optional: start of the identity's validity window.",
+      "format": "date-time",
+      "type": "string"
+    },
+    "valid_until": {
+      "description": "Optional: end of the identity's validity window; identities expire rather than living forever.",
+      "format": "date-time",
+      "type": "string"
+    }
+  },
+  "required": [
+    "agent_id",
+    "display_name",
+    "owner",
+    "purpose",
+    "environment",
+    "status"
+  ],
+  "title": "Agent Identity",
+  "type": "object"
+}

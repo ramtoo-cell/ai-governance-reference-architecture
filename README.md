@@ -1,14 +1,16 @@
 # AI Governance Reference Architecture
 
-**Agent assurance, built by an auditor.** Headers and diagrams only — the
-code behind every project below is private.
+**Agent assurance, built by an auditor.** The flow, the contracts, and a
+runnable synthetic demo are public. The production code behind every
+project below is private — withheld components are named explicitly,
+never revealed.
 
 > **For code, license, or patent terms, contact Ramkumar Bharathan —
-> [ramtoo@gmail.com · github.com/ramtoo-cell](https://ramtoo@gmail.com · github.com/ramtoo-cell).**
+> [ramtoo@gmail.com](mailto:ramtoo@gmail.com) · [github.com/ramtoo-cell](https://github.com/ramtoo-cell).**
 > All rights reserved.
 
-![Reference Architecture](https://img.shields.io/badge/reference architecture-headers_%26_diagrams_only-76B900?style=flat-square)
-![Code](https://img.shields.io/badge/code-private-B3261E?style=flat-square)
+![Reference Architecture](https://img.shields.io/badge/reference_architecture-flow_%C2%B7_contracts_%C2%B7_demo-76B900?style=flat-square)
+![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 ![Contact](https://img.shields.io/badge/for_code-contact_Ramkumar_Bharathan-F9AB00?style=flat-square)
 
 ## The agent control lifecycle
@@ -37,6 +39,44 @@ flowchart LR
 | Judgment | Is this allegation, or proof? | ControlTrace |
 | Platform | How does it all compose at scale? | AI Agent Research Engine |
 | Horizon | What must be controlled by 2027? | Agent Guardrails 2027 |
+
+---
+
+## Run the demo
+
+Real code you can leverage today — a synthetic agent, a gate that answers
+ALLOW / DENY / ESCALATE before anything executes, a hash-chained audit
+log, and an auditor-readable evidence pack:
+
+```bash
+python3 demo/run_demo.py
+```
+
+Standard library only, synthetic data only, toy EXAMPLE rules clearly
+labelled. See [`demo/README.md`](demo/README.md), including *What this
+demo is not*.
+
+## Build to the contracts
+
+The interface shapes are public so others can integrate and emit
+compatible records; the implementation behind them is private:
+
+- [`schemas/agent-identity.schema.json`](schemas/agent-identity.schema.json) — who the agent is
+- [`schemas/policy-decision.schema.json`](schemas/policy-decision.schema.json) — one gate decision
+- [`schemas/audit-log-record.schema.json`](schemas/audit-log-record.schema.json) — one tamper-evident log record
+- [`schemas/evidence-pack.schema.json`](schemas/evidence-pack.schema.json) — the auditor-readable pack
+
+See [`schemas/README.md`](schemas/README.md).
+
+## The flow, and what is withheld
+
+[`docs/flow.md`](docs/flow.md) is the recipe outline: identity → policy →
+gate → execute → evidence → judgment → assurance, with inputs and outputs
+per stage — and a **Withheld by design** table naming exactly what is not
+disclosed: production decision logic, production policy logic, drift
+thresholds and mathematics, MCP scanner signatures, cloud tenant
+configurations, and the production test corpus. The flow is public; the
+recipe inside each stage is not.
 
 ---
 
@@ -175,7 +215,7 @@ Security configuration guardrails for the 12 AI-agent trends of 2027 —
 identity, MCP security, control plane, drift, long-horizon execution,
 SOX evidence — across AWS, GCP, and Azure, for all major models.
 
-**[Agent Guardrails 2027 — Overview](https://ramtoo@gmail.com · github.com/ramtoo-cell/agent-guardrails-2027-overview)**
+**[Agent Guardrails 2027 — Overview](https://github.com/ramtoo-cell/agent-guardrails-2027-overview)**
 — trend graph, architecture diagram, control headers. Code private,
 contact Ramkumar Bharathan.
 
@@ -184,11 +224,11 @@ contact Ramkumar Bharathan.
 ## About
 
 Built by **Ramkumar Bharathan** — technology audit innovation, AI
-governance research. This reference architecture is the shop window: diagrams, headers,
-and the shape of the work. The inner code and ideas stay private.
+governance research. This reference architecture publishes the flow, the public contracts,
+and a synthetic demo. The inner production code and ideas stay private.
 
 > **For code, license, or patent terms, contact Ramkumar Bharathan —
-> [ramtoo@gmail.com · github.com/ramtoo-cell](https://ramtoo@gmail.com · github.com/ramtoo-cell).**
+> [ramtoo@gmail.com](mailto:ramtoo@gmail.com) · [github.com/ramtoo-cell](https://github.com/ramtoo-cell).**
 
 All rights reserved. Nothing here certifies compliance with any standard;
 references to audit and AI-governance frameworks are mappings, not

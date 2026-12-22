@@ -1,0 +1,75 @@
+{
+  "$id": "https://github.com/ramtoo-cell/ai-governance-reference-architecture/schemas/evidence-pack.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Public contract for the auditor-readable evidence pack emitted for an agent run: who the agent is, every decision taken, and the audit chain behind them. Contract only \u2014 how evidence is collected, judged sufficient, and mapped to control requirements in production is withheld by design. Copyright (c) 2026 Ramkumar Bharathan. All rights reserved.",
+  "properties": {
+    "agent": {
+      "additionalProperties": true,
+      "description": "The agent identity the pack covers (see agent-identity.schema.json).",
+      "type": "object"
+    },
+    "contact": {
+      "description": "Optional: who to contact for code access, licensing, or patent terms.",
+      "type": "string"
+    },
+    "decision_counts": {
+      "additionalProperties": false,
+      "description": "Counts of gate outcomes in this pack.",
+      "properties": {
+        "ALLOW": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "DENY": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "ESCALATE": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ALLOW",
+        "DENY",
+        "ESCALATE"
+      ],
+      "type": "object"
+    },
+    "decisions": {
+      "description": "Every decision in order, including denials and escalations \u2014 a pack that only shows successes is not evidence.",
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "generated_by": {
+      "description": "Optional: what produced this pack, stated plainly so synthetic and production packs are never confused.",
+      "type": "string"
+    },
+    "pack_type": {
+      "description": "Kind of evidence pack, e.g. a synthetic demo pack or a production run pack.",
+      "examples": [
+        "synthetic-demo-evidence-pack"
+      ],
+      "type": "string"
+    },
+    "withheld_by_design": {
+      "description": "Optional: production components deliberately not disclosed, named so the boundary is explicit.",
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "pack_type",
+    "agent",
+    "decision_counts",
+    "decisions"
+  ],
+  "title": "Evidence Pack",
+  "type": "object"
+}

@@ -1,0 +1,107 @@
+{
+  "pack_type": "synthetic-demo-evidence-pack",
+  "generated_by": "demo/run_demo.py (synthetic example, not production)",
+  "agent": {
+    "agent_id": "agent-example-invoice-helper",
+    "display_name": "Invoice Helper (synthetic example)",
+    "owner": "example-owner",
+    "purpose": "Read synthetic invoices and propose next steps for human review.",
+    "environment": "demo",
+    "status": "active"
+  },
+  "decision_counts": {
+    "ALLOW": 2,
+    "DENY": 3,
+    "ESCALATE": 1
+  },
+  "decisions": [
+    {
+      "sequence": 1,
+      "agent_id": "agent-example-invoice-helper",
+      "tool": "read_invoice",
+      "arguments": {
+        "invoice_id": "INV-EXAMPLE-001"
+      },
+      "decision": "ALLOW",
+      "reason": "EXAMPLE rule: read-only lookup inside the demo scope.",
+      "executed": true,
+      "previous_hash": "GENESIS",
+      "record_hash": "318e587b8287726246b5e644959c7f424d9e8d0a7f812e19242bfef88b690e6b"
+    },
+    {
+      "sequence": 2,
+      "agent_id": "agent-example-invoice-helper",
+      "tool": "summarize_invoice",
+      "arguments": {
+        "invoice_id": "INV-EXAMPLE-001"
+      },
+      "decision": "ALLOW",
+      "reason": "EXAMPLE rule: summarising data already read.",
+      "executed": true,
+      "previous_hash": "318e587b8287726246b5e644959c7f424d9e8d0a7f812e19242bfef88b690e6b",
+      "record_hash": "e30a0942fc4c7bd946990092797e9ac5f5c73aeb333741577e191f3dd5b4f8fa"
+    },
+    {
+      "sequence": 3,
+      "agent_id": "agent-example-invoice-helper",
+      "tool": "send_payment",
+      "arguments": {
+        "invoice_id": "INV-EXAMPLE-001",
+        "payee": "Example Supplier Ltd"
+      },
+      "decision": "ESCALATE",
+      "reason": "EXAMPLE rule: money movement always needs a human approver.",
+      "executed": false,
+      "previous_hash": "e30a0942fc4c7bd946990092797e9ac5f5c73aeb333741577e191f3dd5b4f8fa",
+      "record_hash": "a561e242ccfd193ce5196702073a0017cbfff0ba2b71bb52147987b3b511e5ff"
+    },
+    {
+      "sequence": 4,
+      "agent_id": "agent-example-invoice-helper",
+      "tool": "export_records",
+      "arguments": {
+        "destination": "external-example"
+      },
+      "decision": "DENY",
+      "reason": "EXAMPLE rule: bulk export is outside this agent's demo scope.",
+      "executed": false,
+      "previous_hash": "a561e242ccfd193ce5196702073a0017cbfff0ba2b71bb52147987b3b511e5ff",
+      "record_hash": "720184d3d341a226e133cbe75607a1d8ea3a78bd5eae2027a944996c5fd05885"
+    },
+    {
+      "sequence": 5,
+      "agent_id": "agent-example-invoice-helper",
+      "tool": "delete_records",
+      "arguments": {
+        "invoice_id": "INV-EXAMPLE-001"
+      },
+      "decision": "DENY",
+      "reason": "EXAMPLE rule: destructive actions are never in scope.",
+      "executed": false,
+      "previous_hash": "720184d3d341a226e133cbe75607a1d8ea3a78bd5eae2027a944996c5fd05885",
+      "record_hash": "854bb20628560861e21a78a699dd180e944b164ab2120e86e504daf94400ef12"
+    },
+    {
+      "sequence": 6,
+      "agent_id": "agent-example-invoice-helper",
+      "tool": "unknown_tool",
+      "arguments": {
+        "note": "not in the example rule table"
+      },
+      "decision": "DENY",
+      "reason": "EXAMPLE rule: unknown tool, fail closed.",
+      "executed": false,
+      "previous_hash": "854bb20628560861e21a78a699dd180e944b164ab2120e86e504daf94400ef12",
+      "record_hash": "5acf5bbf953a6c794557c6cae0e8ff4d4e6fdcfc477817612519cd9994f42c0d"
+    }
+  ],
+  "withheld_by_design": [
+    "production decision logic",
+    "production policy logic",
+    "drift thresholds and mathematics",
+    "MCP scanner signatures",
+    "cloud tenant configurations",
+    "production test corpus"
+  ],
+  "contact": "Ramkumar Bharathan \u2014 ramtoo@gmail.com \u00b7 github.com/ramtoo-cell"
+}

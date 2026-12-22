@@ -1,0 +1,63 @@
+{
+  "$id": "https://github.com/ramtoo-cell/ai-governance-reference-architecture/schemas/audit-log-record.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Public contract for one record in the tamper-evident audit log: a policy decision sealed into a hash chain so edits or removals are detectable. Contract only \u2014 production log storage, anchoring, and verification operations are withheld by design. Copyright (c) 2026 Ramkumar Bharathan. All rights reserved.",
+  "properties": {
+    "action": {
+      "description": "The requested action or tool name.",
+      "type": "string"
+    },
+    "agent_id": {
+      "description": "Identity of the agent whose action was decided.",
+      "type": "string"
+    },
+    "decision": {
+      "description": "Gate outcome recorded for this action.",
+      "enum": [
+        "ALLOW",
+        "DENY",
+        "ESCALATE"
+      ],
+      "type": "string"
+    },
+    "executed": {
+      "description": "Whether the action actually ran.",
+      "type": "boolean"
+    },
+    "previous_hash": {
+      "description": "Hash of the previous record in the chain, or the genesis marker for the first record.",
+      "type": "string"
+    },
+    "reason": {
+      "description": "Human-readable reason recorded with the decision.",
+      "type": "string"
+    },
+    "record_hash": {
+      "description": "Hash of this record's contents including previous_hash; recomputing it is how tampering is detected.",
+      "type": "string"
+    },
+    "recorded_at": {
+      "description": "Optional: when the record was written.",
+      "format": "date-time",
+      "type": "string"
+    },
+    "sequence": {
+      "description": "Position of this record in the log, starting at 1, with no gaps.",
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "sequence",
+    "agent_id",
+    "action",
+    "decision",
+    "reason",
+    "executed",
+    "previous_hash",
+    "record_hash"
+  ],
+  "title": "Audit Log Record",
+  "type": "object"
+}

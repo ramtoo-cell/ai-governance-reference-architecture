@@ -1,0 +1,60 @@
+{
+  "$id": "https://github.com/ramtoo-cell/ai-governance-reference-architecture/schemas/policy-decision.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Public contract for one gate decision on one requested agent action. Contract only \u2014 the production decision logic and policy logic that produce the decision are withheld by design. Copyright (c) 2026 Ramkumar Bharathan. All rights reserved.",
+  "properties": {
+    "action": {
+      "description": "The requested action or tool name, as requested, before any execution.",
+      "examples": [
+        "read_invoice",
+        "send_payment"
+      ],
+      "type": "string"
+    },
+    "agent_id": {
+      "description": "Identity of the agent that requested the action (see agent-identity.schema.json).",
+      "type": "string"
+    },
+    "approver": {
+      "description": "Optional: named human approver when an escalated action was subsequently approved or rejected. The requester and approver are never the same party.",
+      "type": "string"
+    },
+    "arguments_summary": {
+      "additionalProperties": true,
+      "description": "Optional redacted summary of the request arguments sufficient for a reviewer to understand what was asked.",
+      "type": "object"
+    },
+    "decided_at": {
+      "description": "Optional: when the decision was made.",
+      "format": "date-time",
+      "type": "string"
+    },
+    "decision": {
+      "description": "Gate outcome. ESCALATE means a human approver must decide; the action does not execute on escalation alone.",
+      "enum": [
+        "ALLOW",
+        "DENY",
+        "ESCALATE"
+      ],
+      "type": "string"
+    },
+    "executed": {
+      "description": "Whether the action actually ran. Denied and escalated actions must record false.",
+      "type": "boolean"
+    },
+    "reason": {
+      "description": "Human-readable reason for the decision, recorded with the decision itself.",
+      "type": "string"
+    }
+  },
+  "required": [
+    "agent_id",
+    "action",
+    "decision",
+    "reason",
+    "executed"
+  ],
+  "title": "Policy Decision",
+  "type": "object"
+}
