@@ -1,10 +1,15 @@
 # 5 · Agents Doing Audit & SOX Work
 
-![Verdict](https://img.shields.io/badge/verdict-PILOT_ONLY-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-3%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B3261E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-3%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **3/10** · Verdict **PILOT ONLY** — our
-scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **8/10** · Evidence **3/10** · Consequence **High** · Verdict **CONTROL FIRST**
+
+**Use.** Do not scale it yet. Small pilots only, with a named human signing.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
+
+**Hype warning:** momentum is well ahead of evidence here.
 
 ## The trend
 
@@ -57,6 +62,15 @@ Mapping, not certification:
 | Microsoft Agent 365 | agent oversight in the admin plane |
 | AWS / GCP / Azure | evidence collection and retention |
 | IBM | audit and governance workflow framing |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** A wrong audit conclusion can put a false statement in front of investors.
+
+## A source to start with
+
+[PCAOB Updates Its Standards To Clarify Auditor Responsibilities When Using Technology-Assisted Analysis](https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-updates-its-standards-to-clarify-auditor-responsibilities-when-using-technology-assisted-analysis) — PCAOB. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

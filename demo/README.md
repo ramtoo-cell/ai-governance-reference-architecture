@@ -29,6 +29,9 @@ you can read the result without running anything).
 - **Evidence by default** — every decision, including denials, is recorded
   in a hash-chained log and summarised in the evidence pack, so a reviewer
   sees what was asked, what was decided, and why.
+- **The log can be re-checked** — `verify()` catches an edited, reordered,
+  or removed record. A cut-off ending or a fully rebuilt log is caught only
+  if the last hash is also kept somewhere the log's writer cannot change.
 
 The record shapes follow the public contracts in
 [`../schemas/`](../schemas/README.md); the stage-by-stage flow is in

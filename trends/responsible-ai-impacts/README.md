@@ -1,11 +1,13 @@
-# 26 · Responsible-AI Impacts: Fairness, Explainability, Transparency
+# 26 · Responsible-AI Impacts
 
-![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B3261E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **5/10** · Verdict **CONTROL FIRST** — our
-scoring from a December 2026 source scan across vendor, standards, and
-analyst/auditor publications — not source numbers. Gap between momentum and
-evidence is hype risk. [All 34 trends](../README.md)
+Momentum **7/10** · Evidence **5/10** · Consequence **High** · Verdict **CONTROL FIRST**
+
+**Control.** This control is not settled yet. Use a manual safeguard, and do not scale agents that depend on it.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -58,6 +60,17 @@ Mapping, not certification:
 | OWASP LLM Top 10 | toxicity and harmful output themes |
 | IBM | fairness and explainability tooling as integration target |
 | Anthropic / Google Gemini | model transparency and safety reporting surfaces |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** Unfair or unsafe outcomes land on people who never agreed to the risk.
+
+Close call: one point of evidence either way would change this verdict.
+
+## A source to start with
+
+[AI Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) — NIST. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

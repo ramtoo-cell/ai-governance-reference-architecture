@@ -13,9 +13,9 @@ Jarvis touches is still built for human eyes, and R still approves
 the moments where an agent acting on a site becomes an action in the
 world.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
-- Tonight's work ran through structured tools with typed inputs and
+- The build ran through structured tools with typed inputs and
   outputs, not through simulated clicking.
 - The catalog pairs every trend page with schemas and decision shapes
   a machine can consume, not only paragraphs a human can read.
@@ -71,6 +71,6 @@ price means distribution is the whole game — stated, not assumed away.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

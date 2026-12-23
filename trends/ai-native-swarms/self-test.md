@@ -2,17 +2,17 @@
 
 > **Say it aloud:** "Many small agents work in parallel under one coordinator, the way a crew splits a big job instead of one person doing everything."
 
-Trend page: [AI-Native Swarms](README.md) · Verdict: **WATCH + TEST**
+Trend page: [AI-Native Swarms](README.md) · Verdict: **WATCH**
 
 ## How Jarvis embodies it, paired with R
 
-Tonight's build is the embodiment: parallel sub-agent slices, each
+That night's build is the embodiment: parallel sub-agent slices, each
 with a bounded scope, integrated by a coordinator who checks the
 seams. R gives the goal and the guardrails; the swarm splits the
 work; the coordinator — not the loudest slice — owns the final
 report to R.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
 - This page is one slice of a parallel build; sibling slices wrote
   other pages at the same time under the same rules.
@@ -27,8 +27,8 @@ This is orchestrated parallelism, not an emergent swarm. There is no
 agent-to-agent negotiation, no shared blackboard with conflict
 resolution, and the coordinator is a bottleneck and a single point of
 misjudgement. Cost also multiplies: a swarm that duplicates work is
-just an expensive way to be wrong in parallel. Watch plus test is
-honest; proven is not claimed.
+just an expensive way to be wrong in parallel. Watch is the
+honest verdict; proven is not claimed.
 
 ## Invariant, failure mode, test
 
@@ -70,6 +70,6 @@ measurable, and therefore falsifiable.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

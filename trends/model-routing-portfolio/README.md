@@ -1,9 +1,13 @@
 # 23 · Model Routing & Portfolio Governance
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Low-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **5/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst/auditor publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **7/10** · Evidence **5/10** · Consequence **Low** · Verdict **WATCH**
+
+**Control.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -62,6 +66,15 @@ Mapping, not certification:
 | OpenAI / Anthropic / Google Gemini | frontier model terms, regions, and data handling |
 | NVIDIA NIM / NeMo | self-hosted and domain model serving |
 | MIT AI Governance Map | model governance placement in the lifecycle |
+
+## Why this verdict
+
+**Consequence if the control is missing: Low.** A poor routing choice costs money or quality, and is easy to reverse.
+
+## A source to start with
+
+[RouteLLM: Learning to Route LLMs with Preference Data](https://arxiv.org/abs/2406.18665) — arXiv (Ong et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

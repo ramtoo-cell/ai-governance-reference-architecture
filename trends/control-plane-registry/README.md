@@ -1,10 +1,13 @@
 # 3 · Control Plane & Agent Registry
 
-![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-7%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-7%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **7/10** · Verdict **ACT NOW** — our
-scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **8/10** · Evidence **7/10** · Consequence **Medium** · Verdict **BUILD**
+
+**Control.** Plan it into normal work.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -57,6 +60,15 @@ Mapping, not certification:
 | AWS / GCP / Azure | org policy, budgets, event-driven kill switch |
 | NVIDIA NIM / NeMo | model endpoints under central policy |
 | MIT AI Governance Map | governance lifecycle placement |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** A missing registry hides agents, but the harm itself comes through identity, tools and egress.
+
+## A source to start with
+
+[AgentRegistry Control Plane API Reference](https://docs.aws.amazon.com/agent-registry-control/latest/APIReference/Welcome.html) — Amazon Web Services. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

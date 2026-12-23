@@ -1,9 +1,15 @@
 # 47 · Agent Insurance & Liability Transfer
 
-![Verdict](https://img.shields.io/badge/verdict-WATCH-A50E0E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-6%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-6%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-2%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Low-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **6/10** · Evidence **5/10** · Verdict **WATCH** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **6/10** · Evidence **2/10** · Consequence **Low** · Verdict **WATCH**
+
+**Control.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
+
+**Hype warning:** momentum is well ahead of evidence here.
 
 ## The trend
 
@@ -56,6 +62,17 @@ Mapping, not certification:
 | MIT AI Governance Map | accountability and redress placement |
 | AWS / GCP / Azure | shared-responsibility boundaries per platform |
 | Microsoft / IBM | enterprise AI governance and assurance surfaces |
+
+## Why this verdict
+
+**Consequence if the control is missing: Low.** Insurance moves a loss; it does not prevent one.
+
+Evidence was 5 before the 2026-12-23 review. The best source found is a pricing model on paper, not claims history.
+
+## A source to start with
+
+[AI-Native Insurance for Agentic AI: Pricing, Underwriting, and End-to-End Automation](https://arxiv.org/abs/2607.13230) — arXiv (Zhu). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

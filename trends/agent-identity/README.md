@@ -1,10 +1,13 @@
 # 1 · Agent Identity
 
-![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-8%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-8%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **9/10** · Evidence **8/10** · Verdict **ACT NOW** — our
-scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **9/10** · Evidence **8/10** · Consequence **High** · Verdict **ACT NOW**
+
+**Control.** The practice is established and one failure can do serious harm. Put it in place today.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -57,6 +60,17 @@ Mapping, not certification:
 | Microsoft Entra / Agent 365 | agent identity and admin control surface |
 | AWS / GCP / Azure | workload identity, IAM roles, permission boundaries |
 | MIT AI Governance Map | governance lifecycle placement |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** A borrowed or over-wide identity lets an agent act as someone it is not.
+
+Overlaps with: [Secrets & Credential Governance](../secrets-credential-governance/README.md), [Delegation Chains & Authority Attenuation](../delegation-chains-authority/README.md).
+
+## A source to start with
+
+[What are agent identities? Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities) — Microsoft. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

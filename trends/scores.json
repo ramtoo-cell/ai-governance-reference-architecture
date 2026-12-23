@@ -1,0 +1,1092 @@
+{
+  "reviewed": "2026-12-23",
+  "trends": [
+    {
+      "number": 1,
+      "title": "Agent Identity",
+      "slug": "agent-identity",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 8,
+      "consequence": "High",
+      "why": "A borrowed or over-wide identity lets an agent act as someone it is not.",
+      "say": "Every agent gets its own badge with its own limits, so we always know who acted and can switch that badge off.",
+      "source": {
+        "title": "What are agent identities? Microsoft Entra Agent ID",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities"
+      },
+      "overlaps": [
+        35,
+        36
+      ],
+      "before": {
+        "evidence": 8,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 2,
+      "title": "MCP & Tool Security",
+      "slug": "mcp-tool-security",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "A poisoned tool can run commands or leak data in one call.",
+      "say": "An agent may only use the tools on its approved list, and every tool call is checked before it runs.",
+      "source": {
+        "title": "Security Best Practices",
+        "publisher": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 3,
+      "title": "Control Plane & Agent Registry",
+      "slug": "control-plane-registry",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 7,
+      "consequence": "Medium",
+      "why": "A missing registry hides agents, but the harm itself comes through identity, tools and egress.",
+      "say": "One registry lists every agent, its owner, and its limits, so nothing runs that nobody can name.",
+      "source": {
+        "title": "AgentRegistry Control Plane API Reference",
+        "publisher": "Amazon Web Services",
+        "url": "https://docs.aws.amazon.com/agent-registry-control/latest/APIReference/Welcome.html"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 7,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 4,
+      "title": "Long-Horizon Agents",
+      "slug": "long-horizon-agents",
+      "kind": "Use",
+      "momentum": 9,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "Long runs multiply other failures; the direct harm comes through tools, spend and data access.",
+      "say": "The agent keeps working on a goal for hours or days, handing itself clear notes so it never loses the thread.",
+      "source": {
+        "title": "Measuring AI Ability to Complete Long Software Tasks",
+        "publisher": "arXiv (Kwa et al.)",
+        "url": "https://arxiv.org/abs/2503.14499"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 5,
+      "title": "Agents Doing Audit & SOX Work",
+      "slug": "agents-doing-audit-sox",
+      "kind": "Use",
+      "momentum": 8,
+      "evidence": 3,
+      "consequence": "High",
+      "why": "A wrong audit conclusion can put a false statement in front of investors.",
+      "say": "Agents gather and check the evidence for audits, while a qualified human still owns the opinion and signs it.",
+      "source": {
+        "title": "PCAOB Updates Its Standards To Clarify Auditor Responsibilities When Using Technology-Assisted Analysis",
+        "publisher": "PCAOB",
+        "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-updates-its-standards-to-clarify-auditor-responsibilities-when-using-technology-assisted-analysis"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 3,
+        "verdict": "PILOT ONLY"
+      }
+    },
+    {
+      "number": 6,
+      "title": "Continual Learning & Drift",
+      "slug": "continual-learning-drift",
+      "kind": "Use",
+      "momentum": 7,
+      "evidence": 4,
+      "consequence": "Medium",
+      "why": "Behaviour drifts gradually, and a watched agent can be rolled back. Sudden poisoning is covered by memory integrity (row 14).",
+      "say": "The agent remembers lessons between sessions, and we watch closely so yesterday's lesson does not quietly become today's mistake.",
+      "source": {
+        "title": "Continual Learning, Not Training: Online Adaptation For Agents",
+        "publisher": "arXiv (Jaglan et al.)",
+        "url": "https://arxiv.org/abs/2511.01093"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 4,
+        "verdict": "CONTROL FIRST"
+      }
+    },
+    {
+      "number": 7,
+      "title": "AI-Native Swarms",
+      "slug": "ai-native-swarms",
+      "kind": "Use",
+      "momentum": 8,
+      "evidence": 3,
+      "consequence": "Medium",
+      "why": "Swarms mostly multiply cost and error; direct harm comes through each agent's own access.",
+      "say": "Many small agents work in parallel under one coordinator, the way a crew splits a big job instead of one person doing everything.",
+      "source": {
+        "title": "Multi-Agent Systems Powered by Large Language Models: Applications in Swarm Intelligence",
+        "publisher": "arXiv (Jimenez-Romero et al.)",
+        "url": "https://arxiv.org/abs/2503.03800"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 3,
+        "verdict": "WATCH + TEST"
+      }
+    },
+    {
+      "number": 8,
+      "title": "Agent-Native Web",
+      "slug": "agent-native-web",
+      "kind": "Use",
+      "momentum": 7,
+      "evidence": 2,
+      "consequence": "Medium",
+      "why": "Poor agent access to websites breaks tasks; money and data risks sit in other rows.",
+      "say": "Websites publish machine-readable doors for agents, so agents stop pretending to be humans clicking buttons.",
+      "source": {
+        "title": "WebMCP proposal repository",
+        "publisher": "Web Machine Learning Community Group",
+        "url": "https://github.com/webmachinelearning/webmcp"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 2,
+        "verdict": "WATCH"
+      }
+    },
+    {
+      "number": 9,
+      "title": "Human–AI Pairing",
+      "slug": "human-ai-pairing",
+      "kind": "Use",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "Weak pairing lowers decision quality over time. The last gate before an irreversible action is row 40.",
+      "say": "The human owns the irreversible decisions, the agent does the heavy lifting, and both can see exactly where the line is.",
+      "source": {
+        "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions",
+        "publisher": "arXiv (Beck et al.)",
+        "url": "https://arxiv.org/abs/2509.08514"
+      },
+      "overlaps": [
+        40
+      ],
+      "before": {
+        "evidence": 3,
+        "verdict": "REDESIGN REVIEW"
+      },
+      "evidence_change": "Human bias when reviewing AI suggestions has been studied directly; a 3 ignored that."
+    },
+    {
+      "number": 10,
+      "title": "Agent Certification",
+      "slug": "agent-certification",
+      "kind": "Control",
+      "momentum": 6,
+      "evidence": 1,
+      "consequence": "Low",
+      "why": "Having no stamp causes no direct harm. A false stamp would.",
+      "say": "An independent body tests the agent against a public standard and stamps it, the way aircraft and accountants get certified.",
+      "source": null,
+      "overlaps": [
+        33
+      ],
+      "before": {
+        "evidence": 1,
+        "verdict": "UNPROVEN"
+      }
+    },
+    {
+      "number": 11,
+      "title": "Autonomous Scientific Discovery",
+      "slug": "scientific-discovery",
+      "kind": "Use",
+      "momentum": 6,
+      "evidence": 3,
+      "consequence": "Medium",
+      "why": "Bad findings waste effort and mislead, but people usually check before acting on them.",
+      "say": "Agents propose experiments, run them, and learn from the results, with humans checking that the discovery is real.",
+      "source": {
+        "title": "Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?",
+        "publisher": "arXiv (Beel et al.)",
+        "url": "https://arxiv.org/abs/2502.14297"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 3,
+        "verdict": "WATCH"
+      }
+    },
+    {
+      "number": 12,
+      "title": "Neuro-Architected AI",
+      "slug": "neuro-architected-ai",
+      "kind": "Use",
+      "momentum": 5,
+      "evidence": 2,
+      "consequence": "Low",
+      "why": "This is a design idea; no control failure follows from ignoring it.",
+      "say": "Build the agent like a brain in parts — memory, planning, and action as separate systems that check each other.",
+      "source": {
+        "title": "Neuromorphic Computing for Embodied Intelligence in Autonomous Systems: Current Trends, Challenges, and Future Directions",
+        "publisher": "arXiv (Marchisio et al.)",
+        "url": "https://arxiv.org/abs/2507.18139"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 2,
+        "verdict": "WATCH"
+      }
+    },
+    {
+      "number": 13,
+      "title": "Runtime Containment & Sandboxing",
+      "slug": "runtime-containment",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 7,
+      "consequence": "High",
+      "why": "Without containment, one bad action reaches the whole system.",
+      "say": "The agent works inside a locked room, so even if it misbehaves, it cannot reach anything outside.",
+      "source": {
+        "title": "gVisor container sandbox",
+        "publisher": "Google Open Source",
+        "url": "https://github.com/google/gvisor"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 7,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 14,
+      "title": "Context & Memory Integrity",
+      "slug": "context-memory-integrity",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "Poisoned memory steers later actions long after the attack.",
+      "say": "What the agent remembers must be true, current, and traceable to where it learned it.",
+      "source": {
+        "title": "Memory Poisoning Attack and Defense on Memory Based LLM-Agents",
+        "publisher": "arXiv (Sunil et al.)",
+        "url": "https://arxiv.org/abs/2601.05504"
+      },
+      "overlaps": [
+        16
+      ],
+      "before": {
+        "evidence": 6,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 15,
+      "title": "Instruction Trust & Prompt Injection",
+      "slug": "instruction-trust-prompt-injection",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 7,
+      "consequence": "High",
+      "why": "Hidden instructions can turn an agent's own access against its owner.",
+      "say": "Text the agent reads is data, not orders, unless a trusted human actually gave the order.",
+      "source": {
+        "title": "LLM01:2025 Prompt Injection",
+        "publisher": "OWASP GenAI Security Project",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 7,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 16,
+      "title": "Agent Data & RAG Governance",
+      "slug": "agent-data-rag-governance",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "Retrieval can hand one customer another customer's data.",
+      "say": "When the agent looks things up before answering, we govern which documents it may see and cite.",
+      "source": {
+        "title": "Retrieval Pivot Attacks in Hybrid RAG: Measuring and Mitigating Amplified Leakage from Vector Seeds to Graph Expansion",
+        "publisher": "arXiv (Thornton)",
+        "url": "https://arxiv.org/abs/2602.08668"
+      },
+      "overlaps": [
+        14
+      ],
+      "before": {
+        "evidence": 6,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 17,
+      "title": "Egress, Exfiltration & DLP",
+      "slug": "egress-exfiltration-dlp",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "Data that has left cannot be called back.",
+      "say": "We watch every door data could leave through, and block the agent from sending secrets out.",
+      "source": {
+        "title": "Microsoft Purview DLP for Microsoft 365 Copilot and Cowork",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 18,
+      "title": "Agent Supply Chain & AI-BOM",
+      "slug": "supply-chain-ai-bom",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "A compromised component runs with the agent's full access.",
+      "say": "List every part inside the agent, like ingredients on a label, so a bad part can be found fast.",
+      "source": {
+        "title": "Machine Learning Bill of Materials (AI/ML-BOM)",
+        "publisher": "OWASP CycloneDX",
+        "url": "https://cyclonedx.org/capabilities/mlbom/"
+      },
+      "overlaps": [
+        24,
+        46
+      ],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 19,
+      "title": "Evaluation, Red-Teaming & Continuous Assurance",
+      "slug": "evaluation-red-teaming",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "Testing finds failures; other controls have to stop them.",
+      "say": "Test the agent like an attacker would, on a schedule, not just once before launch.",
+      "source": {
+        "title": "Inspect, a framework for large language model evaluations",
+        "publisher": "UK AI Security Institute",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 20,
+      "title": "Observability, Tracing & Audit Evidence",
+      "slug": "observability-tracing-evidence",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 7,
+      "consequence": "High",
+      "why": "With no trustworthy record, nobody can show what the agent did.",
+      "say": "Every agent action leaves a tamper-evident trail an auditor can replay later.",
+      "source": {
+        "title": "Semantic Conventions for Generative AI",
+        "publisher": "OpenTelemetry",
+        "url": "https://github.com/open-telemetry/semantic-conventions-genai"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 7,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 21,
+      "title": "Incident Response & Rogue Agents",
+      "slug": "incident-response-rogue-agents",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "A slow or improvised response lets a contained fault become a loss.",
+      "say": "When an agent goes wrong, a rehearsed plan stops it, preserves evidence, and names who is in charge.",
+      "source": {
+        "title": "SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management",
+        "publisher": "NIST",
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "BUILD"
+      },
+      "evidence_change": "Incident response is an established discipline with current NIST guidance; agent-specific drills are what is new."
+    },
+    {
+      "number": 22,
+      "title": "Cost, Budget & Rate Governance",
+      "slug": "cost-budget-governance",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "Runaway spend is real money, but a cap bounds it.",
+      "say": "Every agent gets a budget, and the meter stops it before a runaway loop spends real money.",
+      "source": {
+        "title": "FinOps for AI",
+        "publisher": "FinOps Foundation",
+        "url": "https://www.finops.org/framework/technology-categories/ai/"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 23,
+      "title": "Model Routing & Portfolio Governance",
+      "slug": "model-routing-portfolio",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 5,
+      "consequence": "Low",
+      "why": "A poor routing choice costs money or quality, and is easy to reverse.",
+      "say": "Send each task to the cheapest model that can do it well, and govern the whole mix, not one model.",
+      "source": {
+        "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+        "publisher": "arXiv (Ong et al.)",
+        "url": "https://arxiv.org/abs/2406.18665"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 24,
+      "title": "Third-Party, Shadow & Local Agents",
+      "slug": "third-party-shadow-agents",
+      "kind": "Control",
+      "momentum": 9,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "An agent nobody registered can hold live credentials nobody will revoke.",
+      "say": "Find the agents nobody registered, because the unlisted ones are the ungoverned ones.",
+      "source": {
+        "title": "The hidden risks of shadow AI",
+        "publisher": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai"
+      },
+      "overlaps": [
+        18,
+        46
+      ],
+      "before": {
+        "evidence": 6,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 25,
+      "title": "Jurisdictional Compliance & Sovereignty",
+      "slug": "jurisdictional-compliance-sovereignty",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 8,
+      "consequence": "High",
+      "why": "One unlawful transfer or prohibited use is a breach that cannot be taken back.",
+      "say": "The agent obeys the rules of the country it is acting in, and data stays where the law says.",
+      "source": {
+        "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+        "publisher": "European Union",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      },
+      "evidence_change": "The EU AI Act is enacted law, which is stronger evidence than a 6."
+    },
+    {
+      "number": 26,
+      "title": "Responsible-AI Impacts",
+      "slug": "responsible-ai-impacts",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 5,
+      "consequence": "High",
+      "why": "Unfair or unsafe outcomes land on people who never agreed to the risk.",
+      "say": "Before scaling, ask who could be harmed, who is left out, and whether the agent can explain itself.",
+      "source": {
+        "title": "AI Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+        "publisher": "NIST",
+        "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "CONTROL FIRST"
+      }
+    },
+    {
+      "number": 27,
+      "title": "Payments & Commerce Agents",
+      "slug": "payments-commerce-agents",
+      "kind": "Use",
+      "momentum": 8,
+      "evidence": 5,
+      "consequence": "High",
+      "why": "Money sent to the wrong place may not come back.",
+      "say": "An agent that can spend money gets strict limits, receipts for everything, and a human approving the big buys.",
+      "source": {
+        "title": "Agentic Commerce Protocol",
+        "publisher": "Stripe",
+        "url": "https://docs.stripe.com/agentic-commerce/protocols/acp"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "PILOT ONLY"
+      }
+    },
+    {
+      "number": 28,
+      "title": "Coding & Computer-Use Agents",
+      "slug": "coding-computer-use-agents",
+      "kind": "Use",
+      "momentum": 9,
+      "evidence": 7,
+      "consequence": "High",
+      "why": "Agents that run code or drive a computer can delete, publish or expose real work.",
+      "say": "Agents write code and use computers like a person would, so their work needs review like a person's.",
+      "source": {
+        "title": "Programming with Pixels: Can Computer-Use Agents do Software Engineering?",
+        "publisher": "arXiv (Aggarwal et al.)",
+        "url": "https://arxiv.org/abs/2502.18525"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      },
+      "evidence_change": "Coding agents are shipping products in daily use; general computer use is less proven, so 7 and not 8."
+    },
+    {
+      "number": 29,
+      "title": "Agent Change Management & Versioning",
+      "slug": "agent-change-management",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "An uncontrolled change is serious but can be rolled back.",
+      "say": "Every change to an agent is versioned and approved, so yesterday's behaviour can always be restored.",
+      "source": {
+        "title": "SP 800-128, Guide for Security-Focused Configuration Management of Information Systems",
+        "publisher": "NIST",
+        "url": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 30,
+      "title": "Digital Workforce & Decision Rights",
+      "slug": "digital-workforce-decision-rights",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 4,
+      "consequence": "Medium",
+      "why": "Unclear decision rights cause harm through what an agent is then allowed to do, not by themselves.",
+      "say": "Write down which decisions agents may make alone and which always belong to a named human.",
+      "source": {
+        "title": "ISO/IEC 38507:2022, Governance implications of the use of artificial intelligence by organizations",
+        "publisher": "ISO/IEC",
+        "url": "https://committee.iso.org/committee/6794475/x/catalogue/"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 4,
+        "verdict": "CONTROL FIRST"
+      }
+    },
+    {
+      "number": 31,
+      "title": "Sequence & Temporal Policy",
+      "slug": "sequence-temporal-policy",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 5,
+      "consequence": "High",
+      "why": "Safe steps in the wrong order, such as read then send, can leak data.",
+      "say": "Some actions are only safe in the right order and at the right time, and policy enforces both.",
+      "source": {
+        "title": "Formal Policy Enforcement for Agentic Systems",
+        "publisher": "arXiv (Palumbo et al.)",
+        "url": "https://arxiv.org/abs/2602.16708"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 32,
+      "title": "Interoperability & Protocol Governance",
+      "slug": "interoperability-protocol-governance",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 4,
+      "consequence": "Medium",
+      "why": "Poor interoperability causes cost and lock-in more than direct harm.",
+      "say": "Agents from different vendors must speak shared, governed languages, or every connection becomes a custom risk.",
+      "source": {
+        "title": "Agent2Agent (A2A) Protocol Specification",
+        "publisher": "A2A Project",
+        "url": "https://a2a-protocol.org/latest/specification/"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 4,
+        "verdict": "WATCH + TEST"
+      }
+    },
+    {
+      "number": 33,
+      "title": "Independent Assurance & Three Lines",
+      "slug": "independent-assurance-three-lines",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 5,
+      "consequence": "Medium",
+      "why": "Assurance reports on controls; the record it relies on is covered by row 20.",
+      "say": "The team that builds the agent, the team that checks it, and the auditors must be different people.",
+      "source": {
+        "title": "ISO/IEC 42006:2025, Requirements for bodies providing audit and certification of artificial intelligence management systems",
+        "publisher": "ISO/IEC",
+        "url": "https://committee.iso.org/committee/6794475/x/catalogue/"
+      },
+      "overlaps": [
+        10
+      ],
+      "before": {
+        "evidence": 5,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 34,
+      "title": "Edge & Physical Agents",
+      "slug": "edge-physical-agents",
+      "kind": "Use",
+      "momentum": 6,
+      "evidence": 3,
+      "consequence": "High",
+      "why": "A software mistake can injure someone.",
+      "say": "Agents in devices and robots act in the physical world, so a software mistake can break real things.",
+      "source": {
+        "title": "PhysiAgent: An Embodied Agent Framework in Physical World",
+        "publisher": "arXiv (Wang et al.)",
+        "url": "https://arxiv.org/abs/2509.24524"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 3,
+        "verdict": "WATCH"
+      }
+    },
+    {
+      "number": 35,
+      "title": "Secrets & Credential Governance",
+      "slug": "secrets-credential-governance",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 7,
+      "consequence": "High",
+      "why": "A leaked key gives an attacker everything the agent could do.",
+      "say": "Keys and passwords for agents are scoped, rotated, and never printed where anyone can copy them.",
+      "source": {
+        "title": "Secrets Management Cheat Sheet",
+        "publisher": "OWASP",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
+      },
+      "overlaps": [
+        1,
+        36
+      ],
+      "before": {
+        "evidence": 7,
+        "verdict": "ACT NOW"
+      }
+    },
+    {
+      "number": 36,
+      "title": "Delegation Chains & Authority Attenuation",
+      "slug": "delegation-chains-authority",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 5,
+      "consequence": "High",
+      "why": "Authority that grows as it is passed on defeats every limit above it.",
+      "say": "When an agent hands work to another agent, the permission only ever gets smaller, never bigger.",
+      "source": {
+        "title": "RFC 8693: OAuth 2.0 Token Exchange",
+        "publisher": "IETF",
+        "url": "https://datatracker.ietf.org/doc/html/rfc8693"
+      },
+      "overlaps": [
+        1,
+        35
+      ],
+      "before": {
+        "evidence": 7,
+        "verdict": "ACT NOW"
+      },
+      "evidence_change": "Single-step token exchange is a mature standard; shrinking authority across several agents is not yet settled practice."
+    },
+    {
+      "number": 37,
+      "title": "Kill Switch & Emergency Stop",
+      "slug": "kill-switch-emergency-stop",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 4,
+      "consequence": "High",
+      "why": "If the stop does not work, every other failure keeps running.",
+      "say": "One tested switch stops the agent everywhere at once, and we drill it before we need it.",
+      "source": {
+        "title": "Can We Stop Malicious AI? KILLBENCH: A Benchmark for External AI Kill Switch Feasibility",
+        "publisher": "arXiv (Lee et al.)",
+        "url": "https://arxiv.org/abs/2511.13725"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      },
+      "evidence_change": "Whether outside kill switches work is still an open research question."
+    },
+    {
+      "number": 38,
+      "title": "Privacy, Retention & Deletion",
+      "slug": "privacy-retention-deletion",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "Keeping or exposing personal data breaks the law and cannot be undone.",
+      "say": "Personal data the agent touches is kept only as long as needed, then deleted for real.",
+      "source": {
+        "title": "SoK: Machine Unlearning for Large Language Models",
+        "publisher": "arXiv (Ren et al.)",
+        "url": "https://arxiv.org/abs/2506.09227"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 7,
+        "verdict": "ACT NOW"
+      },
+      "evidence_change": "The legal duty is mature, but removing data from a trained model is unsolved. 6 reflects both."
+    },
+    {
+      "number": 39,
+      "title": "Data Lineage & Taint Tracking",
+      "slug": "data-lineage-taint-tracking",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "Weak lineage slows clean-up after a problem; it rarely causes one.",
+      "say": "Track where every piece of data came from, so poisoned data can be traced and quarantined.",
+      "source": {
+        "title": "OpenLineage specification",
+        "publisher": "OpenLineage (LF AI & Data)",
+        "url": "https://github.com/OpenLineage/OpenLineage"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 40,
+      "title": "Approval Fatigue & Oversight Quality",
+      "slug": "approval-fatigue-oversight-quality",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "A tired approver is the last gate before an action that cannot be undone.",
+      "say": "If humans approve everything on autopilot, approval means nothing, so we design review they can actually do.",
+      "source": {
+        "title": "AI Agents Push Humans Out of the Loop",
+        "publisher": "arXiv (Mitchell et al.)",
+        "url": "https://arxiv.org/abs/2608.23642"
+      },
+      "overlaps": [
+        9
+      ],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 41,
+      "title": "Content Provenance, C2PA & Watermarking",
+      "slug": "content-provenance-c2pa",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "Missing labels let fakes spread and can breach a labelling duty, but labels can be added.",
+      "say": "Stamp AI-made content with a verifiable label of who made it and how, so fakes stand out.",
+      "source": {
+        "title": "C2PA Specifications 2.5",
+        "publisher": "Coalition for Content Provenance and Authenticity",
+        "url": "https://spec.c2pa.org/specifications/specifications/2.5/index.html"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 42,
+      "title": "Monitor & Judge Agents",
+      "slug": "monitor-judge-agents",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "A weak judge misses faults; other controls should still stop them.",
+      "say": "A second agent watches the first and flags bad behaviour, with a human judging the flags.",
+      "source": {
+        "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+        "publisher": "arXiv (Zheng et al.)",
+        "url": "https://arxiv.org/abs/2306.05685"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 43,
+      "title": "Voice Agents",
+      "slug": "voice-agents",
+      "kind": "Use",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "Medium",
+      "why": "Consent and impersonation risks are real; the action itself passes through other gates.",
+      "say": "Agents that talk and listen need the same identity, consent, and recording rules as any phone call.",
+      "source": {
+        "title": "Building Enterprise Realtime Voice Agents from Scratch: A Technical Tutorial",
+        "publisher": "arXiv (Qiu et al.)",
+        "url": "https://arxiv.org/abs/2603.05413"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 44,
+      "title": "Synthetic Data Governance",
+      "slug": "synthetic-data-governance",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 5,
+      "consequence": "Medium",
+      "why": "Poor synthetic data lowers quality slowly and can be replaced.",
+      "say": "Fake data used for training must be labelled fake and checked, or the agent learns a fiction.",
+      "source": {
+        "title": "AI models collapse when trained on recursively generated data",
+        "publisher": "Nature (Shumailov et al.)",
+        "url": "https://www.nature.com/articles/s41586-024-07566-y"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "WATCH"
+      }
+    },
+    {
+      "number": 45,
+      "title": "Model Extraction & Theft Defense",
+      "slug": "model-extraction-theft",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 6,
+      "consequence": "High",
+      "why": "A stolen model cannot be taken back.",
+      "say": "Stop attackers from copying your model by asking it millions of clever questions.",
+      "source": {
+        "title": "Stealing Part of a Production Language Model",
+        "publisher": "arXiv (Carlini et al.)",
+        "url": "https://arxiv.org/abs/2403.06634"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      }
+    },
+    {
+      "number": 46,
+      "title": "Agent Marketplaces & Procurement",
+      "slug": "agent-marketplaces-procurement",
+      "kind": "Control",
+      "momentum": 8,
+      "evidence": 4,
+      "consequence": "Medium",
+      "why": "A bad purchase is reversible; the risk it brings is covered by third-party agents (row 24).",
+      "say": "Buying an agent from a marketplace needs the same checks as hiring a contractor with keys to the building.",
+      "source": {
+        "title": "Explore AI agents on Cloud Marketplace",
+        "publisher": "Google Cloud",
+        "url": "https://docs.cloud.google.com/marketplace/docs/explore-ai-agents"
+      },
+      "overlaps": [
+        18,
+        24
+      ],
+      "before": {
+        "evidence": 6,
+        "verdict": "BUILD"
+      },
+      "evidence_change": "Vendor catalogues exist, but there is little public evidence on how well listed agents are vetted."
+    },
+    {
+      "number": 47,
+      "title": "Agent Insurance & Liability Transfer",
+      "slug": "agent-insurance-liability",
+      "kind": "Control",
+      "momentum": 6,
+      "evidence": 2,
+      "consequence": "Low",
+      "why": "Insurance moves a loss; it does not prevent one.",
+      "say": "When an agent causes loss, someone must pay, and insurers will price that risk only with real controls.",
+      "source": {
+        "title": "AI-Native Insurance for Agentic AI: Pricing, Underwriting, and End-to-End Automation",
+        "publisher": "arXiv (Zhu)",
+        "url": "https://arxiv.org/abs/2607.13230"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "WATCH"
+      },
+      "evidence_change": "The best source found is a pricing model on paper, not claims history."
+    },
+    {
+      "number": 48,
+      "title": "Energy & Carbon Governance",
+      "slug": "energy-carbon-governance",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 7,
+      "consequence": "Low",
+      "why": "The harm is gradual and shared, not a sudden control failure.",
+      "say": "Agents burn electricity at scale, so their footprint gets measured and budgeted like money.",
+      "source": {
+        "title": "United States Data Center Energy Usage Report: 2025 Update",
+        "publisher": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "WATCH"
+      },
+      "evidence_change": "Data-centre energy use is measured and published by government."
+    },
+    {
+      "number": 49,
+      "title": "Accessibility Agents",
+      "slug": "accessibility-agents",
+      "kind": "Use",
+      "momentum": 7,
+      "evidence": 7,
+      "consequence": "Medium",
+      "why": "Exclusion is a real harm and often a legal one, but it can be found and put right.",
+      "say": "Agents should open doors for people with disabilities, not build new walls in front of them.",
+      "source": {
+        "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+        "publisher": "W3C",
+        "url": "https://www.w3.org/TR/WCAG22/"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "BUILD"
+      },
+      "evidence_change": "WCAG 2.2 is a formal W3C standard."
+    },
+    {
+      "number": 50,
+      "title": "Localization & Language Parity",
+      "slug": "localization-language-parity",
+      "kind": "Control",
+      "momentum": 7,
+      "evidence": 5,
+      "consequence": "Medium",
+      "why": "Uneven quality between languages harms some users, but it can be found and fixed.",
+      "say": "The agent must be just as safe and accurate in every language it speaks, not only in English.",
+      "source": {
+        "title": "Ticket-Bench: A Kickoff for Multilingual and Regionalized Agent Evaluation",
+        "publisher": "arXiv (Almeida et al.)",
+        "url": "https://arxiv.org/abs/2509.14477"
+      },
+      "overlaps": [],
+      "before": {
+        "evidence": 5,
+        "verdict": "BUILD"
+      }
+    }
+  ]
+}

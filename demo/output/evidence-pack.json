@@ -18,81 +18,62 @@
     {
       "sequence": 1,
       "agent_id": "agent-example-invoice-helper",
-      "tool": "read_invoice",
-      "arguments": {
-        "invoice_id": "INV-EXAMPLE-001"
-      },
+      "action": "read_invoice",
       "decision": "ALLOW",
       "reason": "EXAMPLE rule: read-only lookup inside the demo scope.",
       "executed": true,
       "previous_hash": "GENESIS",
-      "record_hash": "318e587b8287726246b5e644959c7f424d9e8d0a7f812e19242bfef88b690e6b"
+      "record_hash": "99a11e739adb11cccd26ae6d6438b3a02d99e15cad4abc28ee38818167fac7c8"
     },
     {
       "sequence": 2,
       "agent_id": "agent-example-invoice-helper",
-      "tool": "summarize_invoice",
-      "arguments": {
-        "invoice_id": "INV-EXAMPLE-001"
-      },
+      "action": "summarize_invoice",
       "decision": "ALLOW",
       "reason": "EXAMPLE rule: summarising data already read.",
       "executed": true,
-      "previous_hash": "318e587b8287726246b5e644959c7f424d9e8d0a7f812e19242bfef88b690e6b",
-      "record_hash": "e30a0942fc4c7bd946990092797e9ac5f5c73aeb333741577e191f3dd5b4f8fa"
+      "previous_hash": "99a11e739adb11cccd26ae6d6438b3a02d99e15cad4abc28ee38818167fac7c8",
+      "record_hash": "a4b288f4eac031545a6aff6c27bbcb3062e996c7b2566a8f5340178dcb0a7eec"
     },
     {
       "sequence": 3,
       "agent_id": "agent-example-invoice-helper",
-      "tool": "send_payment",
-      "arguments": {
-        "invoice_id": "INV-EXAMPLE-001",
-        "payee": "Example Supplier Ltd"
-      },
+      "action": "send_payment",
       "decision": "ESCALATE",
       "reason": "EXAMPLE rule: money movement always needs a human approver.",
       "executed": false,
-      "previous_hash": "e30a0942fc4c7bd946990092797e9ac5f5c73aeb333741577e191f3dd5b4f8fa",
-      "record_hash": "a561e242ccfd193ce5196702073a0017cbfff0ba2b71bb52147987b3b511e5ff"
+      "previous_hash": "a4b288f4eac031545a6aff6c27bbcb3062e996c7b2566a8f5340178dcb0a7eec",
+      "record_hash": "e7cb13fb14db7e0e9e78617ef79e6a1dbf3c88f729b0b520980e17c84dcf858c"
     },
     {
       "sequence": 4,
       "agent_id": "agent-example-invoice-helper",
-      "tool": "export_records",
-      "arguments": {
-        "destination": "external-example"
-      },
+      "action": "export_records",
       "decision": "DENY",
       "reason": "EXAMPLE rule: bulk export is outside this agent's demo scope.",
       "executed": false,
-      "previous_hash": "a561e242ccfd193ce5196702073a0017cbfff0ba2b71bb52147987b3b511e5ff",
-      "record_hash": "720184d3d341a226e133cbe75607a1d8ea3a78bd5eae2027a944996c5fd05885"
+      "previous_hash": "e7cb13fb14db7e0e9e78617ef79e6a1dbf3c88f729b0b520980e17c84dcf858c",
+      "record_hash": "d6f90324f3b57c75c6559ff88a402ecde4d0955950a36ff292fccc60269c911a"
     },
     {
       "sequence": 5,
       "agent_id": "agent-example-invoice-helper",
-      "tool": "delete_records",
-      "arguments": {
-        "invoice_id": "INV-EXAMPLE-001"
-      },
+      "action": "delete_records",
       "decision": "DENY",
       "reason": "EXAMPLE rule: destructive actions are never in scope.",
       "executed": false,
-      "previous_hash": "720184d3d341a226e133cbe75607a1d8ea3a78bd5eae2027a944996c5fd05885",
-      "record_hash": "854bb20628560861e21a78a699dd180e944b164ab2120e86e504daf94400ef12"
+      "previous_hash": "d6f90324f3b57c75c6559ff88a402ecde4d0955950a36ff292fccc60269c911a",
+      "record_hash": "1ceed5452f2890655adc43e908d384f670a2ed706a87b14537994dde297b6728"
     },
     {
       "sequence": 6,
       "agent_id": "agent-example-invoice-helper",
-      "tool": "unknown_tool",
-      "arguments": {
-        "note": "not in the example rule table"
-      },
+      "action": "unknown_tool",
       "decision": "DENY",
       "reason": "EXAMPLE rule: unknown tool, fail closed.",
       "executed": false,
-      "previous_hash": "854bb20628560861e21a78a699dd180e944b164ab2120e86e504daf94400ef12",
-      "record_hash": "5acf5bbf953a6c794557c6cae0e8ff4d4e6fdcfc477817612519cd9994f42c0d"
+      "previous_hash": "1ceed5452f2890655adc43e908d384f670a2ed706a87b14537994dde297b6728",
+      "record_hash": "dedb7ffdb0f646285b47154579c552f22e213ba2d0b409aa8626e0b41952e6c1"
     }
   ],
   "withheld_by_design": [

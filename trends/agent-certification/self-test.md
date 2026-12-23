@@ -2,7 +2,7 @@
 
 > **Say it aloud:** "An independent body tests the agent against a public standard and stamps it, the way aircraft and accountants get certified."
 
-Trend page: [Agent Certification](README.md) · Verdict: **UNPROVEN**
+Trend page: [Agent Certification](README.md) · Verdict: **WATCH**
 
 ## How Jarvis embodies it, paired with R
 
@@ -12,9 +12,9 @@ packs a reviewer can re-perform. R holds the line that self-assessment
 is never dressed up as certification, and this page exists to keep
 that line visible.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
-- Tonight's pages carry their own checks: forbidden-term searches,
+- The pages carry their own checks: forbidden-term searches,
   coverage counts, and gaps admitted on the same page as the claim.
 - Verdicts are scored against evidence, and the weakest trend is
   labelled unproven rather than rounded up.
@@ -70,6 +70,6 @@ prices at zero, however tidy the arithmetic.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

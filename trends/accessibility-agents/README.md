@@ -1,9 +1,13 @@
 # 49 · Accessibility Agents
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-7%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **5/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **7/10** · Evidence **7/10** · Consequence **Medium** · Verdict **BUILD**
+
+**Use.** Plan it into normal work.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -56,6 +60,17 @@ Mapping, not certification:
 | ISO/IEC 42001 | inclusiveness within the AI management system |
 | OWASP Agentic Top 10 | over-reliance and impersonation themes |
 | AWS / GCP / Azure | speech, vision, and captioning services per platform |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Exclusion is a real harm and often a legal one, but it can be found and put right.
+
+Evidence was 5 before the 2026-12-23 review. WCAG 2.2 is a formal W3C standard.
+
+## A source to start with
+
+[Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) — W3C. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

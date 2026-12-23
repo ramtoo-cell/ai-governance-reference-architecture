@@ -1,9 +1,13 @@
 # 38 · Privacy, Retention & Deletion
 
-![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-7%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **7/10** · Verdict **ACT NOW** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **8/10** · Evidence **6/10** · Consequence **High** · Verdict **ACT NOW**
+
+**Control.** The practice is established and one failure can do serious harm. Put it in place today.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -56,6 +60,19 @@ Mapping, not certification:
 | OpenAI / Anthropic / Google Gemini | retention controls, zero-retention options, data residency |
 | AWS / GCP / Azure | lifecycle rules, deletion, and residency per store |
 | MIT AI Governance Map | privacy placement in the governance lifecycle |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** Keeping or exposing personal data breaks the law and cannot be undone.
+
+Evidence was 7 before the 2026-12-23 review. The legal duty is mature, but removing data from a trained model is unsolved. 6 reflects both.
+
+Close call: one point of evidence either way would change this verdict.
+
+## A source to start with
+
+[SoK: Machine Unlearning for Large Language Models](https://arxiv.org/abs/2506.09227) — arXiv (Ren et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

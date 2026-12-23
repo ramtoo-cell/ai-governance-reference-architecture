@@ -11,10 +11,10 @@ to call external tools.
 Jarvis reaches the world through named tools, not through open-ended
 access. The private code carries MCP and tool allowlists: a tool that
 is not on the list for that agent does not run. R sets the boundary —
-for example, sub-agents tonight get file and search tools, not a live
+for example, sub-agents in that build got file and search tools, not a live
 browser and not publishing — and Jarvis works inside it.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
 - This slice was denied live-browser and publishing capability by
   design, and completed the work with the tools it was granted.
@@ -69,6 +69,6 @@ so the thesis is an adoption bet, stated openly.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

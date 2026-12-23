@@ -1,10 +1,15 @@
 # 8 · Agent-Native Web
 
-![Verdict](https://img.shields.io/badge/verdict-WATCH-A50E0E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-2%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-2%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **2/10** · Verdict **WATCH** — our
-scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **7/10** · Evidence **2/10** · Consequence **Medium** · Verdict **WATCH**
+
+**Use.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
+
+**Hype warning:** momentum is well ahead of evidence here.
 
 ## The trend
 
@@ -57,6 +62,15 @@ Mapping, not certification:
 | NIST AI RMF | MAP — third-party and environment risk |
 | Google Gemini / OpenAI / Anthropic | browsing and computer-use agents |
 | AWS / GCP / Azure | egress control and sandboxing |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Poor agent access to websites breaks tasks; money and data risks sit in other rows.
+
+## A source to start with
+
+[WebMCP proposal repository](https://github.com/webmachinelearning/webmcp) — Web Machine Learning Community Group. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

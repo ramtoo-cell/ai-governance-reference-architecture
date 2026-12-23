@@ -1,9 +1,13 @@
 # 37 · Kill Switch & Emergency Stop
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B3261E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-4%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **6/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **7/10** · Evidence **4/10** · Consequence **High** · Verdict **CONTROL FIRST**
+
+**Control.** This control is not settled yet. Use a manual safeguard, and do not scale agents that depend on it.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -56,6 +60,17 @@ Mapping, not certification:
 | ISO/IEC 42001 | operational control and incident readiness |
 | AWS / GCP / Azure | workload stop, session revocation, network fencing |
 | Microsoft Agent 365 | admin control surface for agent fleets |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** If the stop does not work, every other failure keeps running.
+
+Evidence was 6 before the 2026-12-23 review. Whether outside kill switches work is still an open research question.
+
+## A source to start with
+
+[Can We Stop Malicious AI? KILLBENCH: A Benchmark for External AI Kill Switch Feasibility](https://arxiv.org/abs/2511.13725) — arXiv (Lee et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

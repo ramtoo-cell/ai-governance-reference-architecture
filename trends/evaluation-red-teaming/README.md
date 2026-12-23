@@ -1,9 +1,13 @@
 # 19 · Evaluation, Red-Teaming & Continuous Assurance
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **9/10** · Evidence **6/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst/auditor publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **9/10** · Evidence **6/10** · Consequence **Medium** · Verdict **BUILD**
+
+**Control.** Plan it into normal work.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -62,6 +66,17 @@ Mapping, not certification:
 | MITRE ATLAS | adversarial technique catalogue for red teams |
 | NVIDIA NIM / NeMo | guardrail evaluation and safety tooling |
 | Anthropic / OpenAI / Google Gemini | model evaluation surfaces and safety reports |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Testing finds failures; other controls have to stop them.
+
+Close call: one point of evidence either way would change this verdict.
+
+## A source to start with
+
+[Inspect, a framework for large language model evaluations](https://github.com/UKGovernmentBEIS/inspect_ai) — UK AI Security Institute. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

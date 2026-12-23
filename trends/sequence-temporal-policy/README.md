@@ -1,11 +1,13 @@
 # 31 · Sequence & Temporal Policy
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B3261E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **5/10** · Verdict **BUILD** — our scoring from a
-December 2026 source scan across vendor, standards, and analyst/auditor
-publications — not source numbers. Gap between momentum and evidence is hype
-risk. [All 34 trends](../README.md)
+Momentum **8/10** · Evidence **5/10** · Consequence **High** · Verdict **CONTROL FIRST**
+
+**Control.** This control is not settled yet. Use a manual safeguard, and do not scale agents that depend on it.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -58,6 +60,17 @@ Mapping, not certification:
 | ISO/IEC 42001 | AI management system — operational monitoring duties |
 | Anthropic / OpenAI | agent runtime and session control surfaces |
 | AWS / GCP / Azure | session policy and permission boundary machinery |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** Safe steps in the wrong order, such as read then send, can leak data.
+
+Close call: one point of evidence either way would change this verdict.
+
+## A source to start with
+
+[Formal Policy Enforcement for Agentic Systems](https://arxiv.org/abs/2602.16708) — arXiv (Palumbo et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

@@ -17,7 +17,7 @@ evidence without the production logic changing hands.
 
 Each schema is JSON Schema (draft 2020-12), with a description on every
 field. The runnable [`../demo/`](../demo/README.md) emits records in these
-shapes on synthetic data.
+shapes on synthetic data, and `tests/test_demo.py` checks that it does.
 
 ## What the schemas deliberately do not contain
 
