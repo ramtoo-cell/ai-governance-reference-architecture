@@ -238,6 +238,8 @@ Ramkumar Bharathan.*
 
 ## 3 · ControlTrace — allegation vs proof
 
+**[See the showcase](controltrace/README.md)** — a sample case, front and back, and the results.
+
 Teaching AI agents the difference between allegation and proof:
 evaluating AI judgment, evidence sufficiency, and calibrated escalation
 under codified audit standards (PCAOB AS 1105 & ISA 500). The most
