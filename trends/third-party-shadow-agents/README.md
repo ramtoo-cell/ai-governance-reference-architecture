@@ -1,11 +1,13 @@
 # 24 · Third-Party, Shadow & Local Agents
 
-![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **9/10** · Evidence **6/10** · Verdict **ACT NOW** — our scoring from
-a December 2026 source scan across vendor, standards, and analyst/auditor
-publications — not source numbers. Gap between momentum and evidence is hype
-risk. [All 34 trends](../README.md)
+Momentum **9/10** · Evidence **6/10** · Consequence **High** · Verdict **ACT NOW**
+
+**Control.** The practice is established and one failure can do serious harm. Put it in place today.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -58,6 +60,19 @@ Mapping, not certification:
 | MIT AI Governance Map | governance coverage for agents outside central control |
 | Microsoft Entra / Agent 365 | agent discovery and admin control surface |
 | AWS / GCP / Azure | workload identity and permission boundaries per cloud |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** An agent nobody registered can hold live credentials nobody will revoke.
+
+Close call: one point of evidence either way would change this verdict.
+
+Overlaps with: [Agent Supply Chain & AI-BOM](../supply-chain-ai-bom/README.md), [Agent Marketplaces & Procurement](../agent-marketplaces-procurement/README.md).
+
+## A source to start with
+
+[The hidden risks of shadow AI](https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai) — UK National Cyber Security Centre. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

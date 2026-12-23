@@ -1,11 +1,13 @@
 # 33 · Independent Assurance & Three Lines
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **5/10** · Verdict **BUILD** — our scoring from a
-December 2026 source scan across vendor, standards, and analyst/auditor
-publications — not source numbers. Gap between momentum and evidence is hype
-risk. [All 34 trends](../README.md)
+Momentum **7/10** · Evidence **5/10** · Consequence **Medium** · Verdict **WATCH**
+
+**Control.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -58,6 +60,19 @@ Mapping, not certification:
 | OWASP Agentic Top 10 | auditability and traceability themes |
 | IBM | audit and governance practice as integration target |
 | AWS / GCP / Azure | audit evidence and logging services per cloud |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Assurance reports on controls; the record it relies on is covered by row 20.
+
+Close call: one point of evidence either way would change this verdict.
+
+Overlaps with: [Agent Certification](../agent-certification/README.md).
+
+## A source to start with
+
+[ISO/IEC 42006:2025, Requirements for bodies providing audit and certification of artificial intelligence management systems](https://committee.iso.org/committee/6794475/x/catalogue/) — ISO/IEC. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

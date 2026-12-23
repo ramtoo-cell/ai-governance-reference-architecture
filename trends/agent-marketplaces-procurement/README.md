@@ -1,9 +1,15 @@
 # 46 · Agent Marketplaces & Procurement
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-4%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **6/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **8/10** · Evidence **4/10** · Consequence **Medium** · Verdict **WATCH**
+
+**Control.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
+
+**Hype warning:** momentum is well ahead of evidence here.
 
 ## The trend
 
@@ -56,6 +62,19 @@ Mapping, not certification:
 | NIST AI RMF | GOVERN — third-party and supply-chain risk |
 | ISO/IEC 42001 | supplier and third-party AI controls |
 | OWASP Agentic Top 10 | supply-chain and third-party agent themes |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** A bad purchase is reversible; the risk it brings is covered by third-party agents (row 24).
+
+Evidence was 6 before the 2026-12-23 review. Vendor catalogues exist, but there is little public evidence on how well listed agents are vetted.
+
+Overlaps with: [Agent Supply Chain & AI-BOM](../supply-chain-ai-bom/README.md), [Third-Party, Shadow & Local Agents](../third-party-shadow-agents/README.md).
+
+## A source to start with
+
+[Explore AI agents on Cloud Marketplace](https://docs.cloud.google.com/marketplace/docs/explore-ai-agents) — Google Cloud. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

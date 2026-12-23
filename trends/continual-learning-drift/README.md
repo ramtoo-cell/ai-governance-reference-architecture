@@ -1,10 +1,13 @@
 # 6 · Continual Learning & Drift
 
-![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-4%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-4%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **4/10** · Verdict **CONTROL FIRST** — our
-scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **7/10** · Evidence **4/10** · Consequence **Medium** · Verdict **WATCH**
+
+**Use.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -57,6 +60,15 @@ Mapping, not certification:
 | MITRE ATLAS | poisoning technique themes |
 | NVIDIA NIM / NeMo | model serving, evaluation, guardrails |
 | AWS / GCP / Azure | model monitoring and staged deployment |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Behaviour drifts gradually, and a watched agent can be rolled back. Sudden poisoning is covered by memory integrity (row 14).
+
+## A source to start with
+
+[Continual Learning, Not Training: Online Adaptation For Agents](https://arxiv.org/abs/2511.01093) — arXiv (Jaglan et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

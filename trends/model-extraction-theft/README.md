@@ -1,9 +1,13 @@
 # 45 · Model Extraction & Theft Defense
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **6/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **8/10** · Evidence **6/10** · Consequence **High** · Verdict **ACT NOW**
+
+**Control.** The practice is established and one failure can do serious harm. Put it in place today.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -56,6 +60,17 @@ Mapping, not certification:
 | NIST AI RMF | MANAGE — intellectual-property and misuse risk |
 | ISO/IEC 42001 | protection of AI assets within the management system |
 | AWS / GCP / Azure | API quotas, identity, and abuse controls per platform |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** A stolen model cannot be taken back.
+
+Close call: one point of evidence either way would change this verdict.
+
+## A source to start with
+
+[Stealing Part of a Production Language Model](https://arxiv.org/abs/2403.06634) — arXiv (Carlini et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

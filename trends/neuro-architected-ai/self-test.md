@@ -15,9 +15,9 @@ helps design the parts; it does not make Jarvis a brain, and this
 page does not claim spiking networks, neuromorphic hardware, or any
 biological mechanism.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
-- Tonight's build separated the parts in practice: memory retrieved
+- The build separated the parts in practice: memory retrieved
   standing rules, a coordinator planned and integrated, slices acted
   in parallel, and approval boundaries vetoed out-of-scope moves.
 - Failure in one part did not silently become failure in all: a
@@ -74,6 +74,6 @@ ablation test above is therefore part of the business case.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

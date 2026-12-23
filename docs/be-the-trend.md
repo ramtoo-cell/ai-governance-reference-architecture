@@ -2,8 +2,8 @@
 
 Instead of generating pages about trends, this document turns the
 lens around: how does Jarvis — the agent paired with R — itself
-embody each trend, what is the self-test evidence from tonight and
-this workspace, and where is the honest gap?
+embody each trend, what is the self-test evidence from the December 22, 2026
+build, and where is the honest gap?
 
 Rules of evidence, stated once and applied throughout:
 
@@ -48,7 +48,7 @@ Rules of evidence, stated once and applied throughout:
 | 12 | Neuro-Architected AI | [self-test](../trends/neuro-architected-ai/self-test.md) | Brain-parts analogy, labelled analogy, never architecture claim |
 
 Each deep page carries: a speakable one-line explainer, the
-embodiment paired with R, self-test evidence from tonight, the
+embodiment paired with R, self-test evidence from the December 22, 2026 build, the
 honest gap, a unique invariant with its failure mode and test, an
 opportunity thesis with the arithmetic shown, cross-links to related
 trends, and the collaboration contact.
@@ -109,7 +109,7 @@ not-yet because they are not yet. The gaps are the roadmap.
 
 ## Collaborate
 
-The outlines here are public and free to copy. The recipe and
+The outlines here are public to read; please ask before reusing them. The recipe and
 production code behind them are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).
 

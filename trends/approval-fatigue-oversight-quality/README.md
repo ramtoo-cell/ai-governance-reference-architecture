@@ -1,9 +1,13 @@
 # 40 · Approval Fatigue & Oversight Quality
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **6/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **8/10** · Evidence **6/10** · Consequence **High** · Verdict **ACT NOW**
+
+**Control.** The practice is established and one failure can do serious harm. Put it in place today.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -56,6 +60,19 @@ Mapping, not certification:
 | ISO/IEC 42001 | competence and awareness for oversight roles |
 | Anthropic / OpenAI | permission prompts and classifier-assisted approval in coding agents |
 | Microsoft Agent 365 | approval and admin surfaces for agent fleets |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** A tired approver is the last gate before an action that cannot be undone.
+
+Close call: one point of evidence either way would change this verdict.
+
+Overlaps with: [Human–AI Pairing](../human-ai-pairing/README.md).
+
+## A source to start with
+
+[AI Agents Push Humans Out of the Loop](https://arxiv.org/abs/2608.23642) — arXiv (Mitchell et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

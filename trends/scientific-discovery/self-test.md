@@ -9,11 +9,11 @@ Trend page: [Autonomous Scientific Discovery](README.md) · Verdict:
 
 By method, not by laboratory. Jarvis works hypothesis-first for R:
 state the claim, design the check that could kill it, run the check,
-report the result including the failures. Tonight's self-tests are
+report the result including the failures. The self-tests are
 that loop applied to agent controls — small, honest experiments on
 our own system, with R as the reviewer who can reject the conclusion.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
 - Each deep page states an invariant and a test designed to break it,
   not a demonstration designed to flatter it.
@@ -71,6 +71,6 @@ experiments it slows down — a real tension, stated openly.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

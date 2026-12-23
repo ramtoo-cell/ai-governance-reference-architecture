@@ -1,10 +1,15 @@
 # 10 · Agent Certification
 
-![Verdict](https://img.shields.io/badge/verdict-UNPROVEN-A50E0E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-6%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-1%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-6%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-1%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Low-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **6/10** · Evidence **1/10** · Verdict **UNPROVEN** — our
-scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **6/10** · Evidence **1/10** · Consequence **Low** · Verdict **WATCH**
+
+**Control.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
+
+**Hype warning:** momentum is well ahead of evidence here.
 
 ## The trend
 
@@ -57,6 +62,17 @@ Mapping, not certification:
 | MIT AI Governance Map | assurance placement in the lifecycle |
 | AWS / GCP / Azure | evaluation and attestation surfaces |
 | NVIDIA NIM / NeMo | guardrail evaluation tooling |
+
+## Why this verdict
+
+**Consequence if the control is missing: Low.** Having no stamp causes no direct harm. A false stamp would.
+
+Overlaps with: [Independent Assurance & Three Lines](../independent-assurance-three-lines/README.md).
+
+## A source to start with
+
+None. This review found no standards body or government that certifies individual AI
+agents, and that absence is why the evidence score is so low.
 
 ## Withheld by design
 

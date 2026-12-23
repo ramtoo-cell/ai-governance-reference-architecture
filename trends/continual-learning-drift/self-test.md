@@ -3,7 +3,7 @@
 > **Say it aloud:** "The agent remembers lessons between sessions, and we watch closely so yesterday's lesson does not quietly become today's mistake."
 
 Trend page: [Continual Learning & Drift](README.md) · Verdict:
-**CONTROL FIRST**
+**WATCH**
 
 ## How Jarvis embodies it, paired with R
 
@@ -14,9 +14,9 @@ instruction. Labelled plainly: this is retrieval over stored notes,
 not weight updates inside the model. The learning lives in files a
 human can read, correct, and delete.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
-- Standing rules from earlier sessions governed tonight's work without
+- Standing rules from earlier sessions governed that build without
   being restated: approval gates, no invented numbers, honest gaps.
 - Corrections supersede older claims in memory rather than sitting
   beside them as contradictions.
@@ -29,8 +29,8 @@ Retrieval is not learning in the model sense, and drift here is
 memory drift: stale notes, superseded facts still retrieved, lessons
 applied outside the context where they were true. There is no
 published drift metric or threshold on this page, and no measurement
-of how often a retrieved memory was wrong. Control first remains the
-right verdict.
+of how often a retrieved memory was wrong. Watch is the right
+verdict until there is.
 
 ## Invariant, failure mode, test
 
@@ -70,6 +70,6 @@ measured drift control; unmeasured memory is a feature, not a product.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

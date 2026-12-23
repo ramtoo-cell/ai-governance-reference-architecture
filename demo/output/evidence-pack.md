@@ -11,7 +11,7 @@ and test corpus are withheld by design.
 
 ## Decisions
 
-| # | Tool | Decision | Executed | Reason |
+| # | Action | Decision | Executed | Reason |
 |---|---|---|---|---|
 | 1 | `read_invoice` | **ALLOW** | yes | EXAMPLE rule: read-only lookup inside the demo scope. |
 | 2 | `summarize_invoice` | **ALLOW** | yes | EXAMPLE rule: summarising data already read. |
@@ -22,17 +22,19 @@ and test corpus are withheld by design.
 
 ## Audit chain
 
-Each record carries the hash of the previous record, so an edited or
-removed record breaks the chain and is detectable on re-verification.
+Each record carries the hash of the previous record, so an edited,
+reordered, or removed record in the middle is caught by `verify()`.
+A cut-off ending or a fully rebuilt chain is caught only if the last
+hash below is also kept somewhere the log's writer cannot change.
 
 | # | Previous hash | Record hash |
 |---|---|---|
-| 1 | `GENESIS…` | `318e587b82877262…` |
-| 2 | `318e587b82877262…` | `e30a0942fc4c7bd9…` |
-| 3 | `e30a0942fc4c7bd9…` | `a561e242ccfd193c…` |
-| 4 | `a561e242ccfd193c…` | `720184d3d341a226…` |
-| 5 | `720184d3d341a226…` | `854bb20628560861…` |
-| 6 | `854bb20628560861…` | `5acf5bbf953a6c79…` |
+| 1 | `GENESIS…` | `99a11e739adb11cc…` |
+| 2 | `99a11e739adb11cc…` | `a4b288f4eac03154…` |
+| 3 | `a4b288f4eac03154…` | `e7cb13fb14db7e0e…` |
+| 4 | `e7cb13fb14db7e0e…` | `d6f90324f3b57c75…` |
+| 5 | `d6f90324f3b57c75…` | `1ceed5452f289065…` |
+| 6 | `1ceed5452f289065…` | `dedb7ffdb0f64628…` |
 
 ## Withheld by design
 

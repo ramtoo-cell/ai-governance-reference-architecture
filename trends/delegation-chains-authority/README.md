@@ -1,9 +1,13 @@
 # 36 · Delegation Chains & Authority Attenuation
 
-![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-7%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B3261E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **7/10** · Verdict **ACT NOW** — our scoring from a December 2026 source scan across vendor, standards, and analyst publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 50 trends](../README.md)
+Momentum **8/10** · Evidence **5/10** · Consequence **High** · Verdict **CONTROL FIRST**
+
+**Control.** This control is not settled yet. Use a manual safeguard, and do not scale agents that depend on it.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -56,6 +60,21 @@ Mapping, not certification:
 | ISO/IEC 42001 | roles and responsibilities for delegated action |
 | AWS / GCP / Azure | session policies, service-account impersonation controls |
 | MIT AI Governance Map | accountability placement for delegated systems |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** Authority that grows as it is passed on defeats every limit above it.
+
+Evidence was 7 before the 2026-12-23 review. Single-step token exchange is a mature standard; shrinking authority across several agents is not yet settled practice.
+
+Close call: one point of evidence either way would change this verdict.
+
+Overlaps with: [Agent Identity](../agent-identity/README.md), [Secrets & Credential Governance](../secrets-credential-governance/README.md).
+
+## A source to start with
+
+[RFC 8693: OAuth 2.0 Token Exchange](https://datatracker.ietf.org/doc/html/rfc8693) — IETF. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

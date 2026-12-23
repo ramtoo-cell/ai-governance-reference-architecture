@@ -71,8 +71,7 @@ EXAMPLE_REQUESTS = [
 class Decision:
     sequence: int
     agent_id: str
-    tool: str
-    arguments: dict
+    action: str
     decision: str  # ALLOW | DENY | ESCALATE
     reason: str
     executed: bool
@@ -81,11 +80,40 @@ class Decision:
 
     def seal(self) -> None:
         """Hash-chain this record to the previous one (tamper evidence)."""
-        payload = json.dumps(
-            {k: v for k, v in asdict(self).items() if k != "record_hash"},
-            sort_keys=True,
-        )
-        self.record_hash = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+        self.record_hash = record_digest(asdict(self))
+
+
+def record_digest(record: dict) -> str:
+    """SHA-256 over every field of a record except its own hash."""
+    payload = json.dumps(
+        {k: v for k, v in record.items() if k != "record_hash"},
+        sort_keys=True,
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def verify(records: list[dict], expected_head: str | None = None) -> list[str]:
+    """Re-check a log. Returns the problems found; an empty list means none.
+
+    What a bare hash chain proves: an edited, reordered, or removed record
+    in the middle is caught. What it cannot prove by itself: that the end
+    of the log was not cut off, or that someone did not rebuild the whole
+    chain. Both need the last hash kept somewhere the writer cannot change;
+    pass it as ``expected_head``.
+    """
+    problems = []
+    previous_hash = "GENESIS"
+    for position, record in enumerate(records, start=1):
+        if record.get("sequence") != position:
+            problems.append(f"record {position}: sequence is {record.get('sequence')}")
+        if record.get("previous_hash") != previous_hash:
+            problems.append(f"record {position}: does not follow the record before it")
+        if record.get("record_hash") != record_digest(record):
+            problems.append(f"record {position}: contents do not match its hash")
+        previous_hash = record.get("record_hash")
+    if expected_head is not None and previous_hash != expected_head:
+        problems.append("last hash differs from the one held outside the log")
+    return problems
 
 
 def gate(tool: str) -> tuple[str, str]:
@@ -102,13 +130,12 @@ def gate(tool: str) -> tuple[str, str]:
 def run() -> list[Decision]:
     decisions: list[Decision] = []
     previous_hash = "GENESIS"
-    for sequence, (tool, arguments) in enumerate(EXAMPLE_REQUESTS, start=1):
+    for sequence, (tool, _arguments) in enumerate(EXAMPLE_REQUESTS, start=1):
         decision, reason = gate(tool)
         record = Decision(
             sequence=sequence,
             agent_id=AGENT["agent_id"],
-            tool=tool,
-            arguments=arguments,
+            action=tool,
             decision=decision,
             reason=reason,
             executed=(decision == "ALLOW"),
@@ -157,20 +184,22 @@ def render_markdown(pack: dict) -> str:
         "",
         "## Decisions",
         "",
-        "| # | Tool | Decision | Executed | Reason |",
+        "| # | Action | Decision | Executed | Reason |",
         "|---|---|---|---|---|",
     ]
     for d in pack["decisions"]:
         lines.append(
-            f"| {d['sequence']} | `{d['tool']}` | **{d['decision']}** | "
+            f"| {d['sequence']} | `{d['action']}` | **{d['decision']}** | "
             f"{'yes' if d['executed'] else 'no'} | {d['reason']} |"
         )
     lines += [
         "",
         "## Audit chain",
         "",
-        "Each record carries the hash of the previous record, so an edited or",
-        "removed record breaks the chain and is detectable on re-verification.",
+        "Each record carries the hash of the previous record, so an edited,",
+        "reordered, or removed record in the middle is caught by `verify()`.",
+        "A cut-off ending or a fully rebuilt chain is caught only if the last",
+        "hash below is also kept somewhere the log's writer cannot change.",
         "",
         "| # | Previous hash | Record hash |",
         "|---|---|---|",
@@ -201,7 +230,7 @@ def main() -> None:
     print(f"Agent: {AGENT['agent_id']}  (owner: {AGENT['owner']})")
     print("Toy EXAMPLE rules only; production logic withheld by design.\n")
     for d in decisions:
-        print(f"  {d.sequence}. {d.tool:<18} -> {d.decision:<8} executed={'yes' if d.executed else 'no'}")
+        print(f"  {d.sequence}. {d.action:<18} -> {d.decision:<8} executed={'yes' if d.executed else 'no'}")
         print(f"     {d.reason}")
     counts = pack["decision_counts"]
     print(
@@ -215,6 +244,9 @@ def main() -> None:
     md_path = output_dir / "evidence-pack.md"
     json_path.write_text(json.dumps(pack, indent=2) + "\n", encoding="utf-8")
     md_path.write_text(render_markdown(pack), encoding="utf-8")
+    saved = json.loads(json_path.read_text(encoding="utf-8"))["decisions"]
+    problems = verify(saved, expected_head=decisions[-1].record_hash)
+    print(f"Audit chain re-checked from disk: {'intact' if not problems else problems}")
     print(f"Evidence pack written: {md_path}")
     print(f"Evidence pack written: {json_path}")
     print("\nFor code, license, or patent terms, contact Ramkumar Bharathan — ramtoo@gmail.com")

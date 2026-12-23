@@ -12,9 +12,9 @@ files carry goals, decisions, and open items across sessions. R sets
 the horizon and the exit criteria; Jarvis keeps moving inside them
 and surfaces only the decisions that are genuinely R's.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
-- Tonight's build itself is the evidence: a coordinator, parallel
+- The build itself is the evidence: a coordinator, parallel
   slices, integration, and a mid-flight priority change absorbed
   without restarting from zero.
 - Handoffs are written, not remembered vaguely: each slice reports
@@ -69,6 +69,6 @@ than restarting — which is exactly the gap named above.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

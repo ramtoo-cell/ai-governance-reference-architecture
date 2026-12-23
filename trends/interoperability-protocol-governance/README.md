@@ -1,11 +1,13 @@
 # 32 · Interoperability & Protocol Governance
 
-![Verdict](https://img.shields.io/badge/verdict-WATCH_%2B_TEST-A50E0E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-4%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-7%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-4%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **7/10** · Evidence **4/10** · Verdict **WATCH + TEST** — our scoring
-from a December 2026 source scan across vendor, standards, and analyst/auditor
-publications — not source numbers. Gap between momentum and evidence is hype
-risk. [All 34 trends](../README.md)
+Momentum **7/10** · Evidence **4/10** · Consequence **Medium** · Verdict **WATCH**
+
+**Control.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -58,6 +60,15 @@ Mapping, not certification:
 | MIT AI Governance Map | standards and ecosystem governance placement |
 | OpenAI / Anthropic / Google Gemini | agent protocol surfaces as integration targets |
 | Microsoft Entra / Agent 365 | cross-vendor agent identity and admin surface |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Poor interoperability causes cost and lock-in more than direct harm.
+
+## A source to start with
+
+[Agent2Agent (A2A) Protocol Specification](https://a2a-protocol.org/latest/specification/) — A2A Project. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

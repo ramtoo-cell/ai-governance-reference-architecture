@@ -3,17 +3,17 @@
 > **Say it aloud:** "One registry lists every agent, its owner, and its limits, so nothing runs that nobody can name."
 
 Trend page: [Control Plane & Agent Registry](README.md) · Verdict:
-**ACT NOW**
+**BUILD**
 
 ## How Jarvis embodies it, paired with R
 
-Tonight's work ran as registered slices under a coordinator: each
+The build ran as registered slices under a coordinator: each
 slice had a name, a scope, an owner in R, and a report-back contract.
 The trend catalog itself is a control catalog — every trend named,
 scored, and given a verdict — which is the registry habit applied to
 controls, not just to agents.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
 - Parallel slices were dispatched with explicit scope and explicit
   exclusions, then integrated by the coordinator rather than merged
@@ -72,6 +72,6 @@ of the thesis, not hidden by it.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

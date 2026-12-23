@@ -1,10 +1,15 @@
 # 7 · AI-Native Swarms
 
-![Verdict](https://img.shields.io/badge/verdict-WATCH_%2B_TEST-A50E0E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-3%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-WATCH-5F6368?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-3%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **3/10** · Verdict **WATCH + TEST** — our
-scoring from a 16-video scan of 2027 AI-agent trends, not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **8/10** · Evidence **3/10** · Consequence **Medium** · Verdict **WATCH**
+
+**Use.** Follow it and spend little for now.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
+
+**Hype warning:** momentum is well ahead of evidence here.
 
 ## The trend
 
@@ -57,6 +62,15 @@ Mapping, not certification:
 | Anthropic / OpenAI / Google Gemini | multi-agent orchestration surfaces |
 | AWS / GCP / Azure | identity federation and workload isolation |
 | IBM | agent orchestration framing |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Swarms mostly multiply cost and error; direct harm comes through each agent's own access.
+
+## A source to start with
+
+[Multi-Agent Systems Powered by Large Language Models: Applications in Swarm Intelligence](https://arxiv.org/abs/2503.03800) — arXiv (Jimenez-Romero et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

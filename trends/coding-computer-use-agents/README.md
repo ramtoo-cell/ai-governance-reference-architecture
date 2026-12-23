@@ -1,11 +1,13 @@
 # 28 · Coding & Computer-Use Agents
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-7%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **9/10** · Evidence **6/10** · Verdict **BUILD** — our scoring from a
-December 2026 source scan across vendor, standards, and analyst/auditor
-publications — not source numbers. Gap between momentum and evidence is hype
-risk. [All 34 trends](../README.md)
+Momentum **9/10** · Evidence **7/10** · Consequence **High** · Verdict **ACT NOW**
+
+**Use.** It is already in use and one failure can do serious harm. Put limits on it today.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -58,6 +60,17 @@ Mapping, not certification:
 | Anthropic / OpenAI | coding and computer-use agent surfaces |
 | AWS / GCP / Azure | sandboxed execution and ephemeral environments |
 | ISO/IEC 42001 | AI management system — change and release control |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** Agents that run code or drive a computer can delete, publish or expose real work.
+
+Evidence was 6 before the 2026-12-23 review. Coding agents are shipping products in daily use; general computer use is less proven, so 7 and not 8.
+
+## A source to start with
+
+[Programming with Pixels: Can Computer-Use Agents do Software Engineering?](https://arxiv.org/abs/2502.18525) — arXiv (Aggarwal et al.). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

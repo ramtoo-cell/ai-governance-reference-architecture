@@ -3,7 +3,7 @@
 > **Say it aloud:** "The human owns the irreversible decisions, the agent does the heavy lifting, and both can see exactly where the line is."
 
 Trend page: [Human–AI Pairing](README.md) · Verdict:
-**REDESIGN REVIEW**
+**BUILD**
 
 ## How Jarvis embodies it, paired with R
 
@@ -15,9 +15,9 @@ R's name — always need R's explicit per-action approval, however
 broad a general instruction sounds. Decisions are bundled so R picks
 once, clearly, instead of being dripped with prompts.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
-- Tonight's build ran autonomously inside the grant and stopped at
+- The build ran autonomously inside the grant and stopped at
   every boundary: no commit, no push, no index edits, because those
   were R's calls or another slice's scope.
 - A priority change from R — top twelve deep first — was absorbed
@@ -30,9 +30,8 @@ once, clearly, instead of being dripped with prompts.
 Pairing quality is unmeasured. There is no metric here for how often
 R's approval was informed versus tired, no tracking of overrides that
 proved right or wrong, and R remains a bottleneck by design — which
-is safer, and slower, and both facts deserve stating. Redesign
-review is the verdict because the review itself needs redesigning,
-ours included.
+is safer, and slower, and both facts deserve stating. The review step itself
+needs redesigning, ours included.
 
 ## Invariant, failure mode, test
 
@@ -74,6 +73,6 @@ the fatigue failure wearing a dashboard.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

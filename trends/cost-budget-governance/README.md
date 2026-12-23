@@ -1,9 +1,13 @@
 # 22 · Cost, Budget & Rate Governance
 
-![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-BUILD-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-Medium-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **6/10** · Verdict **BUILD** — our scoring from a December 2026 source scan across vendor, standards, and analyst/auditor publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **8/10** · Evidence **6/10** · Consequence **Medium** · Verdict **BUILD**
+
+**Control.** Plan it into normal work.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -62,6 +66,17 @@ Mapping, not certification:
 | ISO/IEC 42001 | resource management for AI operations |
 | AWS / GCP / Azure | budgets, quotas, and rate controls per workload |
 | OpenAI / Anthropic / Google Gemini | usage metering and rate-limit surfaces |
+
+## Why this verdict
+
+**Consequence if the control is missing: Medium.** Runaway spend is real money, but a cap bounds it.
+
+Close call: one point of evidence either way would change this verdict.
+
+## A source to start with
+
+[FinOps for AI](https://www.finops.org/framework/technology-categories/ai/) — FinOps Foundation. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

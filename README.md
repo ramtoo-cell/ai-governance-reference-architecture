@@ -44,7 +44,7 @@ flowchart LR
 
 The top 12 trends are deep, not shallow: each has a self-test page
 showing how the agent paired with Ram embodies that trend, the real
-evidence from the night this was built, the honest gap, a unique
+evidence from the December 22, 2026 build, the honest gap, a unique
 invariant and failure mode, and a labelled opportunity thesis with
 the math shown. Trends 13–50 are catalog treatment until they earn
 the same depth. Read [Be the Trend](docs/be-the-trend.md) and the
@@ -52,8 +52,9 @@ the same depth. Read [Be the Trend](docs/be-the-trend.md) and the
 
 ## Collaborate
 
-Copy the outline freely — chevrons, flow, contracts, catalog. The
-recipe stays private: production decision logic, policy logic, drift
+The outline is public to read: chevrons, flow, contracts, catalog. To
+reuse it, ask first; [`NOTICE.md`](NOTICE.md) has the terms. The recipe
+stays private: production decision logic, policy logic, drift
 math, scanner signatures, and test corpus are withheld by design and
 named per trend. If you are building agent governance and want the
 code, a license, patent terms, or a collaborator who audits what he
@@ -65,14 +66,15 @@ builds: **Ramkumar Bharathan — [ramtoo@gmail.com](mailto:ramtoo@gmail.com)**.
 
 Real code you can leverage today — a synthetic agent, a gate that answers
 ALLOW / DENY / ESCALATE before anything executes, a hash-chained audit
-log, and an auditor-readable evidence pack:
+log that is re-checked at the end, and an auditor-readable evidence pack:
 
 ```bash
 python3 demo/run_demo.py
 ```
 
 Standard library only, synthetic data only, toy EXAMPLE rules clearly
-labelled. See [`demo/README.md`](demo/README.md), including *What this
+labelled. `python3 -m unittest discover -s tests` checks the demo against
+the public contracts and tries to tamper with its log. See [`demo/README.md`](demo/README.md), including *What this
 demo is not*.
 
 ## Build to the contracts
@@ -101,64 +103,65 @@ recipe inside each stage is not.
 
 Every trend gets the same treatment: flow outline, public contract,
 synthetic EXAMPLE decisions, framework/platform mapping, and the
-production logic named as withheld. The first 12 came from a 16-video
-scan; trends 13–50 from a December 2026 source scan across vendor,
-standards, and analyst/auditor publications. Momentum and evidence are
-our scoring (0–10) — not source numbers; the gap is hype risk. Full
-index: [`trends/README.md`](trends/README.md).
+production logic named as withheld. Evidence and consequence set the
+verdict by one published rule; momentum never does. Scores are our
+judgement, and each links to a source where one exists. Rule, limits and
+change log: [`trends/README.md`](trends/README.md).
 
-| # | Trend | Momentum | Evidence | Verdict |
-|---|---|---|---|---|
-| 1 | [Agent Identity](trends/agent-identity/README.md) | 9 | 8 | **ACT NOW** |
-| 2 | [MCP & Tool Security](trends/mcp-tool-security/README.md) | 9 | 6 | **ACT NOW** |
-| 3 | [Control Plane & Agent Registry](trends/control-plane-registry/README.md) | 8 | 7 | **ACT NOW** |
-| 4 | [Long-Horizon Agents](trends/long-horizon-agents/README.md) | 9 | 6 | **BUILD** |
-| 5 | [Agents Doing Audit & SOX Work](trends/agents-doing-audit-sox/README.md) | 8 | 3 | **PILOT ONLY** |
-| 6 | [Continual Learning & Drift](trends/continual-learning-drift/README.md) | 7 | 4 | **CONTROL FIRST** |
-| 7 | [AI-Native Swarms](trends/ai-native-swarms/README.md) | 8 | 3 | **WATCH + TEST** |
-| 8 | [Agent-Native Web](trends/agent-native-web/README.md) | 7 | 2 | **WATCH** |
-| 9 | [Human–AI Pairing](trends/human-ai-pairing/README.md) | 8 | 3 | **REDESIGN REVIEW** |
-| 10 | [Agent Certification](trends/agent-certification/README.md) | 6 | 1 | **UNPROVEN** |
-| 11 | [Autonomous Scientific Discovery](trends/scientific-discovery/README.md) | 6 | 3 | **WATCH** |
-| 12 | [Neuro-Architected AI](trends/neuro-architected-ai/README.md) | 5 | 2 | **WATCH** |
-| 13 | [Runtime Containment & Sandboxing](trends/runtime-containment/README.md) | 9 | 7 | **ACT NOW** |
-| 14 | [Context & Memory Integrity](trends/context-memory-integrity/README.md) | 9 | 6 | **ACT NOW** |
-| 15 | [Instruction Trust & Prompt Injection](trends/instruction-trust-prompt-injection/README.md) | 9 | 7 | **ACT NOW** |
-| 16 | [Agent Data & RAG Governance](trends/agent-data-rag-governance/README.md) | 9 | 6 | **ACT NOW** |
-| 17 | [Egress, Exfiltration & DLP](trends/egress-exfiltration-dlp/README.md) | 8 | 6 | **ACT NOW** |
-| 18 | [Agent Supply Chain & AI-BOM](trends/supply-chain-ai-bom/README.md) | 8 | 6 | **BUILD** |
-| 19 | [Evaluation, Red-Teaming & Continuous Assurance](trends/evaluation-red-teaming/README.md) | 9 | 6 | **BUILD** |
-| 20 | [Observability, Tracing & Audit Evidence](trends/observability-tracing-evidence/README.md) | 9 | 7 | **ACT NOW** |
-| 21 | [Incident Response & Rogue Agents](trends/incident-response-rogue-agents/README.md) | 8 | 5 | **BUILD** |
-| 22 | [Cost, Budget & Rate Governance](trends/cost-budget-governance/README.md) | 8 | 6 | **BUILD** |
-| 23 | [Model Routing & Portfolio Governance](trends/model-routing-portfolio/README.md) | 7 | 5 | **BUILD** |
-| 24 | [Third-Party, Shadow & Local Agents](trends/third-party-shadow-agents/README.md) | 9 | 6 | **ACT NOW** |
-| 25 | [Jurisdictional Compliance & Sovereignty](trends/jurisdictional-compliance-sovereignty/README.md) | 8 | 6 | **BUILD** |
-| 26 | [Responsible-AI Impacts](trends/responsible-ai-impacts/README.md) | 7 | 5 | **CONTROL FIRST** |
-| 27 | [Payments & Commerce Agents](trends/payments-commerce-agents/README.md) | 8 | 5 | **PILOT ONLY** |
-| 28 | [Coding & Computer-Use Agents](trends/coding-computer-use-agents/README.md) | 9 | 6 | **BUILD** |
-| 29 | [Agent Change Management & Versioning](trends/agent-change-management/README.md) | 8 | 6 | **BUILD** |
-| 30 | [Digital Workforce & Decision Rights](trends/digital-workforce-decision-rights/README.md) | 7 | 4 | **CONTROL FIRST** |
-| 31 | [Sequence & Temporal Policy](trends/sequence-temporal-policy/README.md) | 8 | 5 | **BUILD** |
-| 32 | [Interoperability & Protocol Governance](trends/interoperability-protocol-governance/README.md) | 7 | 4 | **WATCH + TEST** |
-| 33 | [Independent Assurance & Three Lines](trends/independent-assurance-three-lines/README.md) | 7 | 5 | **BUILD** |
-| 34 | [Edge & Physical Agents](trends/edge-physical-agents/README.md) | 6 | 3 | **WATCH** |
-| 35 | [Secrets & Credential Governance](trends/secrets-credential-governance/README.md) | 8 | 7 | **ACT NOW** |
-| 36 | [Delegation Chains & Authority Attenuation](trends/delegation-chains-authority/README.md) | 8 | 7 | **ACT NOW** |
-| 37 | [Kill Switch & Emergency Stop](trends/kill-switch-emergency-stop/README.md) | 7 | 6 | **BUILD** |
-| 38 | [Privacy, Retention & Deletion](trends/privacy-retention-deletion/README.md) | 8 | 7 | **ACT NOW** |
-| 39 | [Data Lineage & Taint Tracking](trends/data-lineage-taint-tracking/README.md) | 7 | 6 | **BUILD** |
-| 40 | [Approval Fatigue & Oversight Quality](trends/approval-fatigue-oversight-quality/README.md) | 8 | 6 | **BUILD** |
-| 41 | [Content Provenance, C2PA & Watermarking](trends/content-provenance-c2pa/README.md) | 8 | 6 | **BUILD** |
-| 42 | [Monitor & Judge Agents](trends/monitor-judge-agents/README.md) | 8 | 6 | **BUILD** |
-| 43 | [Voice Agents](trends/voice-agents/README.md) | 8 | 6 | **BUILD** |
-| 44 | [Synthetic Data Governance](trends/synthetic-data-governance/README.md) | 7 | 5 | **WATCH** |
-| 45 | [Model Extraction & Theft Defense](trends/model-extraction-theft/README.md) | 8 | 6 | **BUILD** |
-| 46 | [Agent Marketplaces & Procurement](trends/agent-marketplaces-procurement/README.md) | 8 | 6 | **BUILD** |
-| 47 | [Agent Insurance & Liability Transfer](trends/agent-insurance-liability/README.md) | 6 | 5 | **WATCH** |
-| 48 | [Energy & Carbon Governance](trends/energy-carbon-governance/README.md) | 7 | 5 | **WATCH** |
-| 49 | [Accessibility Agents](trends/accessibility-agents/README.md) | 7 | 5 | **BUILD** |
-| 50 | [Localization & Language Parity](trends/localization-language-parity/README.md) | 7 | 5 | **BUILD** |
+<!-- table -->
+| # | Trend | Kind | Momentum | Evidence | Consequence | Verdict |
+|---|---|---|---|---|---|---|
+| 1 | [Agent Identity](trends/agent-identity/README.md) | Control | 9 | 8 | High | **ACT NOW** |
+| 2 | [MCP & Tool Security](trends/mcp-tool-security/README.md) | Control | 9 | 6 | High | **ACT NOW** · close call |
+| 3 | [Control Plane & Agent Registry](trends/control-plane-registry/README.md) | Control | 8 | 7 | Medium | **BUILD** |
+| 4 | [Long-Horizon Agents](trends/long-horizon-agents/README.md) | Use | 9 | 6 | Medium | **BUILD** · close call |
+| 5 | [Agents Doing Audit & SOX Work](trends/agents-doing-audit-sox/README.md) | Use | 8 | 3 | High | **CONTROL FIRST** · hype |
+| 6 | [Continual Learning & Drift](trends/continual-learning-drift/README.md) | Use | 7 | 4 | Medium | **WATCH** |
+| 7 | [AI-Native Swarms](trends/ai-native-swarms/README.md) | Use | 8 | 3 | Medium | **WATCH** · hype |
+| 8 | [Agent-Native Web](trends/agent-native-web/README.md) | Use | 7 | 2 | Medium | **WATCH** · hype |
+| 9 | [Human–AI Pairing](trends/human-ai-pairing/README.md) | Use | 8 | 6 | Medium | **BUILD** · close call |
+| 10 | [Agent Certification](trends/agent-certification/README.md) | Control | 6 | 1 | Low | **WATCH** · hype |
+| 11 | [Autonomous Scientific Discovery](trends/scientific-discovery/README.md) | Use | 6 | 3 | Medium | **WATCH** |
+| 12 | [Neuro-Architected AI](trends/neuro-architected-ai/README.md) | Use | 5 | 2 | Low | **WATCH** |
+| 13 | [Runtime Containment & Sandboxing](trends/runtime-containment/README.md) | Control | 9 | 7 | High | **ACT NOW** |
+| 14 | [Context & Memory Integrity](trends/context-memory-integrity/README.md) | Control | 9 | 6 | High | **ACT NOW** · close call |
+| 15 | [Instruction Trust & Prompt Injection](trends/instruction-trust-prompt-injection/README.md) | Control | 9 | 7 | High | **ACT NOW** |
+| 16 | [Agent Data & RAG Governance](trends/agent-data-rag-governance/README.md) | Control | 9 | 6 | High | **ACT NOW** · close call |
+| 17 | [Egress, Exfiltration & DLP](trends/egress-exfiltration-dlp/README.md) | Control | 8 | 6 | High | **ACT NOW** · close call |
+| 18 | [Agent Supply Chain & AI-BOM](trends/supply-chain-ai-bom/README.md) | Control | 8 | 6 | High | **ACT NOW** · close call |
+| 19 | [Evaluation, Red-Teaming & Continuous Assurance](trends/evaluation-red-teaming/README.md) | Control | 9 | 6 | Medium | **BUILD** · close call |
+| 20 | [Observability, Tracing & Audit Evidence](trends/observability-tracing-evidence/README.md) | Control | 9 | 7 | High | **ACT NOW** |
+| 21 | [Incident Response & Rogue Agents](trends/incident-response-rogue-agents/README.md) | Control | 8 | 6 | High | **ACT NOW** · close call |
+| 22 | [Cost, Budget & Rate Governance](trends/cost-budget-governance/README.md) | Control | 8 | 6 | Medium | **BUILD** · close call |
+| 23 | [Model Routing & Portfolio Governance](trends/model-routing-portfolio/README.md) | Control | 7 | 5 | Low | **WATCH** |
+| 24 | [Third-Party, Shadow & Local Agents](trends/third-party-shadow-agents/README.md) | Control | 9 | 6 | High | **ACT NOW** · close call |
+| 25 | [Jurisdictional Compliance & Sovereignty](trends/jurisdictional-compliance-sovereignty/README.md) | Control | 8 | 8 | High | **ACT NOW** |
+| 26 | [Responsible-AI Impacts](trends/responsible-ai-impacts/README.md) | Control | 7 | 5 | High | **CONTROL FIRST** · close call |
+| 27 | [Payments & Commerce Agents](trends/payments-commerce-agents/README.md) | Use | 8 | 5 | High | **CONTROL FIRST** · close call |
+| 28 | [Coding & Computer-Use Agents](trends/coding-computer-use-agents/README.md) | Use | 9 | 7 | High | **ACT NOW** |
+| 29 | [Agent Change Management & Versioning](trends/agent-change-management/README.md) | Control | 8 | 6 | Medium | **BUILD** · close call |
+| 30 | [Digital Workforce & Decision Rights](trends/digital-workforce-decision-rights/README.md) | Control | 7 | 4 | Medium | **WATCH** |
+| 31 | [Sequence & Temporal Policy](trends/sequence-temporal-policy/README.md) | Control | 8 | 5 | High | **CONTROL FIRST** · close call |
+| 32 | [Interoperability & Protocol Governance](trends/interoperability-protocol-governance/README.md) | Control | 7 | 4 | Medium | **WATCH** |
+| 33 | [Independent Assurance & Three Lines](trends/independent-assurance-three-lines/README.md) | Control | 7 | 5 | Medium | **WATCH** · close call |
+| 34 | [Edge & Physical Agents](trends/edge-physical-agents/README.md) | Use | 6 | 3 | High | **CONTROL FIRST** |
+| 35 | [Secrets & Credential Governance](trends/secrets-credential-governance/README.md) | Control | 8 | 7 | High | **ACT NOW** |
+| 36 | [Delegation Chains & Authority Attenuation](trends/delegation-chains-authority/README.md) | Control | 8 | 5 | High | **CONTROL FIRST** · close call |
+| 37 | [Kill Switch & Emergency Stop](trends/kill-switch-emergency-stop/README.md) | Control | 7 | 4 | High | **CONTROL FIRST** |
+| 38 | [Privacy, Retention & Deletion](trends/privacy-retention-deletion/README.md) | Control | 8 | 6 | High | **ACT NOW** · close call |
+| 39 | [Data Lineage & Taint Tracking](trends/data-lineage-taint-tracking/README.md) | Control | 7 | 6 | Medium | **BUILD** · close call |
+| 40 | [Approval Fatigue & Oversight Quality](trends/approval-fatigue-oversight-quality/README.md) | Control | 8 | 6 | High | **ACT NOW** · close call |
+| 41 | [Content Provenance, C2PA & Watermarking](trends/content-provenance-c2pa/README.md) | Control | 8 | 6 | Medium | **BUILD** · close call |
+| 42 | [Monitor & Judge Agents](trends/monitor-judge-agents/README.md) | Control | 8 | 6 | Medium | **BUILD** · close call |
+| 43 | [Voice Agents](trends/voice-agents/README.md) | Use | 8 | 6 | Medium | **BUILD** · close call |
+| 44 | [Synthetic Data Governance](trends/synthetic-data-governance/README.md) | Control | 7 | 5 | Medium | **WATCH** · close call |
+| 45 | [Model Extraction & Theft Defense](trends/model-extraction-theft/README.md) | Control | 8 | 6 | High | **ACT NOW** · close call |
+| 46 | [Agent Marketplaces & Procurement](trends/agent-marketplaces-procurement/README.md) | Control | 8 | 4 | Medium | **WATCH** · hype |
+| 47 | [Agent Insurance & Liability Transfer](trends/agent-insurance-liability/README.md) | Control | 6 | 2 | Low | **WATCH** · hype |
+| 48 | [Energy & Carbon Governance](trends/energy-carbon-governance/README.md) | Control | 7 | 7 | Low | **WATCH** |
+| 49 | [Accessibility Agents](trends/accessibility-agents/README.md) | Use | 7 | 7 | Medium | **BUILD** |
+| 50 | [Localization & Language Parity](trends/localization-language-parity/README.md) | Control | 7 | 5 | Medium | **WATCH** · close call |
+<!-- /table -->
 
 Framework and platform names across the catalog — NIST AI RMF,
 ISO/IEC 42001, OWASP MCP / LLM / Agentic Top 10, MITRE ATLAS, MIT AI

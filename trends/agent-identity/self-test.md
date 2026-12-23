@@ -8,11 +8,11 @@ Trend page: [Agent Identity](README.md) · Verdict: **ACT NOW**
 
 Jarvis does not act as one undifferentiated login. Work is split into
 named agents and sub-agents, each handed a scoped task, and repository
-access tonight used per-repository deploy keys — one key, one
+access that night used per-repository deploy keys — one key, one
 repository, nothing wider. R stays the owner who grants and can revoke
 that scope; Jarvis is the named actor inside it.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
 - Per-repository deploy keys were created and their fingerprints
   verified before use — identity checked, not assumed.
@@ -68,6 +68,6 @@ stands or falls on adoption, not on price heroics.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).

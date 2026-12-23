@@ -1,9 +1,13 @@
 # 16 · Agent Data & RAG Governance
 
-![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-ACT_NOW-137333?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-9%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-6%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **9/10** · Evidence **6/10** · Verdict **ACT NOW** — our scoring from a December 2026 source scan across vendor, standards, and analyst/auditor publications — not source numbers.
-Gap between momentum and evidence is hype risk. [All 34 trends](../README.md)
+Momentum **9/10** · Evidence **6/10** · Consequence **High** · Verdict **ACT NOW**
+
+**Control.** The practice is established and one failure can do serious harm. Put it in place today.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -62,6 +66,19 @@ Mapping, not certification:
 | AWS / GCP / Azure | managed retrieval with identity-aware access control |
 | Microsoft Entra / Agent 365 | identity-based access to enterprise content |
 | MIT AI Governance Map | data governance placement in the lifecycle |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** Retrieval can hand one customer another customer's data.
+
+Close call: one point of evidence either way would change this verdict.
+
+Overlaps with: [Context & Memory Integrity](../context-memory-integrity/README.md).
+
+## A source to start with
+
+[Retrieval Pivot Attacks in Hybrid RAG: Measuring and Mitigating Amplified Leakage from Vector Seeds to Graph Expansion](https://arxiv.org/abs/2602.08668) — arXiv (Thornton). Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

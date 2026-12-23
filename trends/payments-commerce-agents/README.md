@@ -1,11 +1,13 @@
 # 27 · Payments & Commerce Agents
 
-![Verdict](https://img.shields.io/badge/verdict-PILOT_ONLY-B06000?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
+![Verdict](https://img.shields.io/badge/verdict-CONTROL_FIRST-B3261E?style=flat-square) ![Momentum](https://img.shields.io/badge/momentum-8%2F10-76B900?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-5%2F10-F9AB00?style=flat-square) ![Consequence](https://img.shields.io/badge/consequence-High-5F6368?style=flat-square) ![Production code](https://img.shields.io/badge/production_code-private-B3261E?style=flat-square)
 
-Momentum **8/10** · Evidence **5/10** · Verdict **PILOT ONLY** — our scoring
-from a December 2026 source scan across vendor, standards, and analyst/auditor
-publications — not source numbers. Gap between momentum and evidence is hype
-risk. [All 34 trends](../README.md)
+Momentum **8/10** · Evidence **5/10** · Consequence **High** · Verdict **CONTROL FIRST**
+
+**Use.** Do not scale it yet. Small pilots only, with a named human signing.
+
+Scores are our judgement, not figures from a source.
+[How verdicts are set](../README.md#how-verdicts-are-set) · [All 50 trends](../README.md)
 
 ## The trend
 
@@ -58,6 +60,17 @@ Mapping, not certification:
 | AWS / GCP / Azure | token vaults and payment service integration points |
 | OpenAI | commerce agent surface as integration target |
 | Microsoft Entra / Agent 365 | agent identity behind payment authority |
+
+## Why this verdict
+
+**Consequence if the control is missing: High.** Money sent to the wrong place may not come back.
+
+Close call: one point of evidence either way would change this verdict.
+
+## A source to start with
+
+[Agentic Commerce Protocol](https://docs.stripe.com/agentic-commerce/protocols/acp) — Stripe. Link checked on 2026-12-23. It supports
+the topic; it did not set the score.
 
 ## Withheld by design
 

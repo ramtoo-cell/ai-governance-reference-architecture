@@ -3,7 +3,7 @@
 > **Say it aloud:** "Agents gather and check the evidence for audits, while a qualified human still owns the opinion and signs it."
 
 Trend page: [Agents Doing Audit & SOX Work](README.md) · Verdict:
-**PILOT ONLY**. SOX is the Sarbanes-Oxley law on financial reporting
+**CONTROL FIRST**. SOX is the Sarbanes-Oxley law on financial reporting
 controls.
 
 ## How Jarvis embodies it, paired with R
@@ -15,9 +15,9 @@ private code includes a hash-chained audit log — each record linked
 to the one before, so silent edits break the chain — and evidence
 packs built for a reviewer, not for the agent.
 
-## Self-test evidence (tonight, this workspace)
+## Self-test evidence (December 22, 2026 build)
 
-- Tonight's pages were checked with explicit searches for forbidden
+- The pages were checked with explicit searches for forbidden
   terms, and the counts reported rather than asserted.
 - Claims in these pages are labelled: evidence, analogy, thesis, or
   gap. Unverified is said out loud, in the same breath as the claim.
@@ -29,8 +29,9 @@ packs built for a reviewer, not for the agent.
 This is not SOX assurance and does not pretend to be. Jarvis checking
 Jarvis is not independence; there is no qualified auditor opinion, no
 control testing against a real financial process, and no segregation
-of duties inside one agent. Pilot only is the correct verdict, and
-this page is evidence for the pilot, not a promotion out of it.
+of duties inside one agent. Control first is the right verdict: small
+pilots with a human signing, and this page is not a promotion out of
+that.
 
 ## Invariant, failure mode, test
 
@@ -72,6 +73,6 @@ is the product, not the prose.
 
 ## Collaborate
 
-The outline on this page is public and free to copy. The recipe and
+The outline on this page is public to read; please ask before reusing it. The recipe and
 production code behind it are private. To collaborate or license,
 contact Ram — [ramtoo@gmail.com](mailto:ramtoo@gmail.com).
